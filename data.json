@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-04 19:37:26",
-  "updateTs": 1796384246,
+  "updateTime": "2026-12-04 19:41:01",
+  "updateTs": 1796384461,
   "date": "2026-12-04",
   "total": 30,
   "ai_news": [
@@ -148,9 +148,9 @@
     },
     {
       "title": "DeepSeek联手华为硬气",
-      "summary": "热度 2862340",
-      "url": "https://www.toutiao.com/trending/7714272308736720932/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714272308736720932%22%2C%22hot_board_impr_id%22%3A%2220261204193726B3E884DFA27603500964%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA%E7%A1%AC%E6%B0%94%22%7D&rank=&style_id=40132&topic_id=7714272308736720932",
-      "ts": 1796384246,
+      "summary": "热度 1738871",
+      "url": "https://www.toutiao.com/trending/7714272308736720932/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714272308736720932%22%2C%22hot_board_impr_id%22%3A%22202612041941013AA0C2C22C7A9CA07F98%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA%E7%A1%AC%E6%B0%94%22%7D&rank=&style_id=40132&topic_id=7714272308736720932",
+      "ts": 1796384461,
       "source": "今日热榜"
     },
     {
