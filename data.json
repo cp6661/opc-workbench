@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-04 06:19:35",
-  "updateTs": 1796336375,
+  "updateTime": "2026-12-04 19:37:26",
+  "updateTs": 1796384246,
   "date": "2026-12-04",
   "total": 30,
   "ai_news": [
@@ -19,45 +19,45 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "我已经退订了所有AI订阅",
-      "summary": "退订全部AI订阅并体验两周后，老刘重新梳理了免费模型、思考模型与牛马模型的分工，以及个人和企业开发中的选型方法。",
-      "url": "https://juejin.cn/post/7714172871124238386",
-      "ts": 1796118079,
+      "title": "JetBrains 启动自愿离职计划：AI 冲击下，Kotlin 的未来在哪里",
+      "summary": "2026 年 12 月 2 日，JetBrains 发布了一篇文章： JetBrains at 26: Our Priorities 文章宣布，公司将启动一项自愿离职及支持计划，符合条件的员工可以选择",
+      "url": "https://juejin.cn/post/7714924176699818019",
+      "ts": 1796271833,
       "source": "掘金·AI热文"
     },
     {
-      "title": "当 99% 的代码由 AI 编写，Code Review 该怎么做？",
-      "summary": "现在写代码早就不是瓶颈了，审代码才是。 以前一个人一天写两百行，同事花半小时就能看完；现在用上 Claude Code 或 Cursor，一上午能甩出两千行改动的 PR。",
-      "url": "https://juejin.cn/post/7714193142933340198",
-      "ts": 1796124297,
+      "title": "🚀 2026 年 11 月 GitHub 十大热门项目排行榜 🔥",
+      "summary": "2026年11月GitHub十大：t3code遥控编码Agent，magpie编排已付费额度，官方Skills与浏览器、视频、SEO、人在回路一并上榜。",
+      "url": "https://juejin.cn/post/7714893392325591067",
+      "ts": 1796285970,
       "source": "掘金·AI热文"
     },
     {
-      "title": "推荐 11 个本月热门的 GitHub 开源项目，尤其是第 9 个。",
-      "summary": "01 rea-video：视频拆解 刷到一条视频，想知道里面的镜头怎么拍、特效怎么做的。 可以用用 rea-video。 这个开源项目能把视频按镜头拆开，分析哪些画面是实拍、哪些可能是 AI 生成的",
-      "url": "https://juejin.cn/post/7714118625019330594",
-      "ts": 1796104828,
+      "title": "GitHub 热榜上手｜Astryx：一周 +1.3 万 star 的 Agent 设计系统",
+      "summary": "GitHub 热榜上手｜Astryx：一周 +1.3 万 star 的 Agent 设计系统 📌 本文整理自官方文档与社区公开资料，未做真机实测。",
+      "url": "https://juejin.cn/post/7714365311848841235",
+      "ts": 1796167811,
       "source": "掘金·AI热文"
     },
     {
-      "title": "别只会用 Playwright、Appium了？这 8 款开源 AI 自动化工具实测推荐！",
-      "summary": "大家好，我是狂师。 这两年，「自动化」在测试开发领域的玩法彻底变了。以前做自动化就是写脚本，Selenium、Appium、Playwright，元素定位、显式等待、断言一层层搭起来，脚本成本的大头主",
-      "url": "https://juejin.cn/post/7713831803769585679",
-      "ts": 1796085823,
+      "title": "我用 Next.js 16 给电竞馆做了套排班工资系统：从 localStorage 到 MySQL，踩了 7 个坑",
+      "summary": "我用 Next.js 16 给电竞馆做了套排班工资系统：从 localStorage 到 MySQL，踩了 7 个坑 一、缘起：一个小需求，一堆隐形复杂度 需求听起来很简单：给一家电竞馆排班、算工资。",
+      "url": "https://juejin.cn/post/7714351960786812979",
+      "ts": 1796192096,
       "source": "掘金·AI热文"
     },
     {
-      "title": "我也来试试已经 202k star 的 Ponytail 马尾辫",
-      "summary": "实测 202k star 的 Ponytail 编码 Skill：QoderCLI + DeepSeek 对比测试，成本、耗时、代码量、token 分别降 79%、97%、73%、76%。",
-      "url": "https://juejin.cn/post/7713933856307658815",
-      "ts": 1796103083,
+      "title": "别再用 AI 写计算逻辑了：你的页面卡死，连鼠标都点不动",
+      "summary": "上周，我帮一个同行救火。 他们团队用 AI 赶工了一个数据看板。需求挺复杂：前端要接收几万条原始 JSON，在前端进行多维度的过滤、排序、聚合计算，最后用 ECharts 画出 6 个联动的图表。 在",
+      "url": "https://juejin.cn/post/7714720425897246756",
+      "ts": 1796282708,
       "source": "掘金·AI热文"
     },
     {
-      "title": "AI 生成率进了 KPI，最慌的是写代码最快的人",
-      "summary": "有些公司已经把「AI 生成代码占比」写进个人考核：后端手写不超过 10%、前端 AI 生成不低于 70%。这篇文章拆了生码率考核的 5 个漏洞，以及为什么先受伤的是写得最快的那批人。",
-      "url": "https://juejin.cn/post/7714530371635544064",
-      "ts": 1796206018,
+      "title": "Laravel Go 高性能全栈框架发布",
+      "summary": "Laravel Go 高性能全栈框架发布 Laravel Go 进入测试阶段，将 Laravel 的路由、校验、模型、队列、工作流、邮件和 Inertia 支持带到了 Go 原生的 net/http",
+      "url": "https://juejin.cn/post/7714567094885253135",
+      "ts": 1796255659,
       "source": "掘金·AI热文"
     },
     {
@@ -112,38 +112,10 @@
   ],
   "tech_news": [
     {
-      "title": "前端转行干能干什么？我转行试了下（被迫）",
-      "summary": "本帅背景介绍 我大概是2024年毕业的，大学是在南京上的。今年9月份，我刚好25岁。 今年4月份左右，我开始和公司谈离职。因为一些原因，公司当时没有正式让我离开。后来我的人虽然已经不怎么去公司了，但还",
-      "url": "https://juejin.cn/post/7714118505072017408",
-      "ts": 1796111638,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "2026 年了，jQuery 真的该死了吗？",
-      "summary": "Shopify主题改版为例，说明在服务端渲染、轻交互、无构建流程及非专业维护者场景下，选用jQuery而非React是基于体积、双份渲染和维护成本的权衡，并给出多版本冲突、XSS防范及状态复杂时切换框架的实践边界。",
-      "url": "https://juejin.cn/post/7713867505236508706",
-      "ts": 1796095535,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "我把项目里的 Zustand 全删了：代码量减半，Bug 少了，性能还起飞了",
-      "summary": "上个月，我接手了一个让人头皮发麻的中后台重构项目。 前端一共 4 个人，写了两年，大概 5 万多行代码。看着技术栈很时髦：React 18 + TypeScript + Vite + Zustand。",
-      "url": "https://juejin.cn/post/7713952547741384747",
-      "ts": 1796088517,
-      "source": "掘金·技术热文"
-    },
-    {
       "title": "一段 Kotlin 协程代码，藏着 5 个问题：你能发现几个？",
       "summary": "先来看一段 Kotlin 协程代码。 这是一个文件导入场景：多个协程并发解析文件，只有新文档才加入",
       "url": "https://juejin.cn/post/7714182610776178728",
       "ts": 1796166742,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "我给我的诗写了个后台，顺手写了 一个组件库ew-solid-ui",
-      "summary": "我给我的诗写了个后台，顺手写了 84 个组件 上个月我想找一首四五年前写的词，只记得里面同时出现了\"雨\"和\"站台\"。在三个笔记软件里翻，最后在一个早就停止更新的 App 里找到了，而且只剩一张截图。",
-      "url": "https://juejin.cn/post/7714067225170853942",
-      "ts": 1796114227,
       "source": "掘金·技术热文"
     },
     {
@@ -161,10 +133,38 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "前端日志和后端日志怎么记：分级、JSON 格式、按天分文件与保留策略",
-      "summary": "日志不是越多越好。后端七字段 JSON、按天切留 30 天，ERROR 单独落盘；前端错误全量、行为 10% 采样、关闭页用 sendBeacon；全程 trace_id 串联，写盘前脱敏。",
-      "url": "https://juejin.cn/post/7714180504904335387",
-      "ts": 1796122577,
+      "title": "Flutter Analyzer ，这玩意还有这么大的优化空间",
+      "summary": "自从不用 IDE 之后，原本以为现在可以省不少内存了，没想道 Dart Analyzer 开始叫你做人。 所以现在 Dart SDK 上 Analyzer 性能的 issue 就很多，因为它真的耗时，",
+      "url": "https://juejin.cn/post/7714632358938837043",
+      "ts": 1796259360,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "2027 制药行业 ERP 系统架构选型笔记：从 GMP 合规追溯到动态 MCP 接入",
+      "summary": "针对2027年制药业在GMP合规追溯、批次效价核算与智能体协同方面的转型需求，本文以中立行业观察视角对比万达宝（Multiable）、用友、金蝶及浪潮4家主流ERP厂商的核心特点、适用边界与动态MCP能力。",
+      "url": "https://juejin.cn/post/7715034013349642280",
+      "ts": 1796299591,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "DeepSeek联手华为硬气",
+      "summary": "热度 2862340",
+      "url": "https://www.toutiao.com/trending/7714272308736720932/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714272308736720932%22%2C%22hot_board_impr_id%22%3A%2220261204193726B3E884DFA27603500964%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA%E7%A1%AC%E6%B0%94%22%7D&rank=&style_id=40132&topic_id=7714272308736720932",
+      "ts": 1796384246,
+      "source": "今日热榜"
+    },
+    {
+      "title": "MiniMaxM4不用试了，已经用不起了！",
+      "summary": "一夜之间，“凤雏”又牛逼起来了！ “好评如潮，股价大涨” 肯定又有一批人吹牛逼，一批人被带坑里了。 我其实本来是想安安静静搞创作去了。耐不住好奇心掏出了我那尘封已久布满灰尘的入门级年订阅账号，然后搞得",
+      "url": "https://juejin.cn/post/7715067232682770474",
+      "ts": 1796361357,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "2027 年初，uni-app 官方停更，老项目该何去何从？",
+      "summary": "2027 年初 uni-app App 端确认停更，但停更不等于不能用。看清范围、算清成本，再决定是否需要迁移",
+      "url": "https://juejin.cn/post/7714979094500737059",
+      "ts": 1796347825,
       "source": "掘金·技术热文"
     },
     {
