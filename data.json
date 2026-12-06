@@ -1,21 +1,14 @@
 {
-  "updateTime": "2026-12-05 12:44:47",
-  "updateTs": 1796445887,
-  "date": "2026-12-05",
+  "updateTime": "2026-12-06 12:10:11",
+  "updateTs": 1796530211,
+  "date": "2026-12-06",
   "total": 30,
   "ai_news": [
     {
-      "title": "SenseNova U1.6 Python 部署实战：从环境准备到生成第一张图",
-      "summary": "之前我把 SenseNova U1.5 亲自部署到服务器上跑过一遍，网络和依赖都留下了一些经验。 SenseNova U1.6 上线后，我先把 Python 推理这条路线单独重新跑通",
-      "url": "https://juejin.cn/post/7714541774019067930",
-      "ts": 1796207843,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "2027 年最火的 AI 项目出炉，No.1 易主！",
-      "summary": "2027 年最火的 AI 项目出炉，No.1 易主！ 1. 前言 每年年初，开源圈最期待的一份榜单就是「GitHub 年度星标增长榜」——它不看总 star 存量，而是看这一年里新增了多少 star，",
-      "url": "https://juejin.cn/post/7714586518954033192",
-      "ts": 1796226207,
+      "title": "🚀 2026 年 11 月 GitHub 十大热门项目排行榜 🔥",
+      "summary": "2026年11月GitHub十大：t3code遥控编码Agent，magpie编排已付费额度，官方Skills与浏览器、视频、SEO、人在回路一并上榜。",
+      "url": "https://juejin.cn/post/7714893392325591067",
+      "ts": 1796285970,
       "source": "掘金·AI热文"
     },
     {
@@ -26,31 +19,10 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "🚀 2026 年 11 月 GitHub 十大热门项目排行榜 🔥",
-      "summary": "2026年11月GitHub十大：t3code遥控编码Agent，magpie编排已付费额度，官方Skills与浏览器、视频、SEO、人在回路一并上榜。",
-      "url": "https://juejin.cn/post/7714893392325591067",
-      "ts": 1796285970,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "我用 Next.js 16 给电竞馆做了套排班工资系统：从 localStorage 到 MySQL，踩了 7 个坑",
-      "summary": "我用 Next.js 16 给电竞馆做了套排班工资系统：从 localStorage 到 MySQL，踩了 7 个坑 一、缘起：一个小需求，一堆隐形复杂度 需求听起来很简单：给一家电竞馆排班、算工资。",
-      "url": "https://juejin.cn/post/7714351960786812979",
-      "ts": 1796192096,
-      "source": "掘金·AI热文"
-    },
-    {
       "title": "别再用 AI 写计算逻辑了：你的页面卡死，连鼠标都点不动",
       "summary": "上周，我帮一个同行救火。 他们团队用 AI 赶工了一个数据看板。需求挺复杂：前端要接收几万条原始 JSON，在前端进行多维度的过滤、排序、聚合计算，最后用 ECharts 画出 6 个联动的图表。 在",
       "url": "https://juejin.cn/post/7714720425897246756",
       "ts": 1796282708,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "Laravel Go 高性能全栈框架发布",
-      "summary": "Laravel Go 高性能全栈框架发布 Laravel Go 进入测试阶段，将 Laravel 的路由、校验、模型、队列、工作流、邮件和 Inertia 支持带到了 Go 原生的 net/http",
-      "url": "https://juejin.cn/post/7714567094885253135",
-      "ts": 1796255659,
       "source": "掘金·AI热文"
     },
     {
@@ -61,11 +33,32 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "长上下文",
-      "summary": "模型一次能处理的输入长度，越长越费显存，常用压缩与检索优化。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
+      "title": "当 Harness 标准化后，工程师还剩什么？",
+      "summary": "当 Harness 标准化后，工程师还剩什么？用钱、对、权三个问题重拆 Agent 的工程决策：O(N²) 账单与缓存、工具契约与 Pass^k 评测、三层安全纵深与记忆防投毒，落点是约束优先于指导。",
+      "url": "https://juejin.cn/post/7715045210581221416",
+      "ts": 1796304744,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "夯爆了，影视界的 Codex 来了！",
+      "summary": "前两天我刚测完 LibTV 手机端，聊的是怎么把地铁、开会、带娃这些碎片时间利用起来，掏出手机随手跑几条有意思的小短片。 但真坐回电脑前，开始正儿八经做一条几十上百个镜头的商业片、AI 影视或者复杂分",
+      "url": "https://juejin.cn/post/7715272637536174131",
+      "ts": 1796379285,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "summary": "大家好，我是 COCO。 最近和不少打算转 AI Agent 的前后端朋友聊天，发现很多同学在现阶段会有这么个困惑：每天高强度的写各种 Prompt，RAG 比较了解甚至简单搭过，LangChain/",
+      "url": "https://juejin.cn/post/7715083820814778402",
+      "ts": 1796369743,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "当 AI 开始写 UI，我们缺的不是模型，是\"设计词汇\"",
+      "summary": "怎么让 Agent 写出\"像人设计的\"界面？它的答案不是更强的模型，而是——给 Agent 一套设计的语言。",
+      "url": "https://juejin.cn/post/7714718621202038834",
+      "ts": 1796280152,
+      "source": "掘金·AI热文"
     },
     {
       "title": "大模型 LLM",
@@ -108,36 +101,29 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "RAG",
+      "summary": "检索增强生成，让模型先查外部资料库再回答，减少胡编。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
     {
-      "title": "Flutter Analyzer ，这玩意还有这么大的优化空间",
-      "summary": "自从不用 IDE 之后，原本以为现在可以省不少内存了，没想道 Dart Analyzer 开始叫你做人。 所以现在 Dart SDK 上 Analyzer 性能的 issue 就很多，因为它真的耗时，",
-      "url": "https://juejin.cn/post/7714632358938837043",
-      "ts": 1796259360,
+      "title": "淘宝搜不到的东西，能不能去全世界找？一个程序员的创业尝试",
+      "summary": "一、商品越来越多，为什么找东西还是这么难？ 刷短视频看到一个喜欢的杯子，却不知道品牌；在民宿拍下一把椅子，回家后搜遍电商平台，也没找到同款。想购买国外的小众商品，更是不知道从哪里下手。 最近研究创业需",
+      "url": "https://juejin.cn/post/7715390924095963151",
+      "ts": 1796383585,
       "source": "掘金·技术热文"
     },
     {
-      "title": "Claude Code 团队是如何做代码审查的",
-      "summary": "我们之前说过，Claude Code 自身约 90% 的代码都是 Claude 写的。那么在这个产出量下，代码怎么审？还有人读代码吗？出了问题谁来兜住？ 这篇文章讲的是 Claude Code 团队的",
-      "url": "https://juejin.cn/post/7714593032323645466",
-      "ts": 1796222687,
+      "title": "神技分享：App加锁，App隐藏？苹果官方自带，只需要一个长按",
+      "summary": "最近，发现了一个苹果系统自带的一个逆天神技：任何三方应用，只需要长按选择“需要密码”，就可以隐藏App 或者 给App加锁。iOS18及以上的系统就可以使用。 系统应用大部分不支持： 支持的：相册！！",
+      "url": "https://juejin.cn/post/7714940648910290987",
+      "ts": 1796292076,
       "source": "掘金·技术热文"
-    },
-    {
-      "title": "中国大模型揪出数十个新加密标准漏洞",
-      "summary": "热度 1489232",
-      "url": "https://www.toutiao.com/trending/7715270436342956582/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715270436342956582%22%2C%22hot_board_impr_id%22%3A%2220261205124446002157A15FE2547CA134%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8F%AA%E5%87%BA%E6%95%B0%E5%8D%81%E4%B8%AA%E6%96%B0%E5%8A%A0%E5%AF%86%E6%A0%87%E5%87%86%E6%BC%8F%E6%B4%9E%22%7D&rank=&style_id=40132&topic_id=7715270436342956582",
-      "ts": 1796445887,
-      "source": "今日热榜"
-    },
-    {
-      "title": "鸿蒙星光盛典见证中国系统亿级底气",
-      "summary": "热度 1219280",
-      "url": "https://www.toutiao.com/trending/7715493559012524095/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715493559012524095%22%2C%22hot_board_impr_id%22%3A%2220261205124446002157A15FE2547CA134%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%B8%BF%E8%92%99%E6%98%9F%E5%85%89%E7%9B%9B%E5%85%B8%E8%A7%81%E8%AF%81%E4%B8%AD%E5%9B%BD%E7%B3%BB%E7%BB%9F%E4%BA%BF%E7%BA%A7%E5%BA%95%E6%B0%94%22%7D&rank=&style_id=40132&topic_id=7715493559012524095",
-      "ts": 1796445887,
-      "source": "今日热榜"
     },
     {
       "title": "MiniMaxM4不用试了，已经用不起了！",
@@ -154,64 +140,78 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "一人公司用 FastAPI+Vue3 搭工作台，我把 5 个阶段跑通了",
-      "summary": "我面对的是一堆很碎的东西：选题在微信收藏里，草稿在公众号后台，数据靠手工抄进 Excel。每篇文章的状态都要靠记忆维护。于是我在本机开了个空目录，先写了 database.py 里的三张表：accou",
-      "url": "https://juejin.cn/post/7714718621200908338",
-      "ts": 1796270013,
+      "title": "一线大厂的Git规范",
+      "summary": "前言 最近有球友问：三哥，有没有好一点的Git规范，可以发我参考一下？ 今天这篇文章，我就把一线大厂都在用的Git规范从头到尾给你拆解一遍。 希望对你会有所帮助。 更多项目实战在Java突击队网：su",
+      "url": "https://juejin.cn/post/7715284568966037554",
+      "ts": 1796372128,
       "source": "掘金·技术热文"
     },
     {
-      "title": "🏆 抖音兴趣卡全面开放——做兴趣卡获百万流量",
-      "summary": "抖音兴趣卡是AI生成的互动内容体裁。创作者通过自然语言对话，将用户感兴趣的垂类内容制作成可点击、选择、滑动和体验的交互卡片。",
-      "url": "https://juejin.cn/post/7714549212150792232",
-      "ts": 1796209508,
+      "title": "因 Google Ads 投流图片太暴露，险些导致谷歌包被下架",
+      "summary": "可最近一次违规警告有点离奇，Google说我们的图片过于暴露，可我们翻遍了Google Play后台都没有找到Google附件里提到的违规图片",
+      "url": "https://juejin.cn/post/7714906316322422827",
+      "ts": 1796303237,
       "source": "掘金·技术热文"
     },
     {
-      "title": "HTTP",
-      "summary": "网页传输协议，浏览器与服务器通信的基础。",
+      "title": "抖音官方 CLI 上线：一句话搜同行爆款、扒文案，实测全记录",
+      "summary": "抖音开放平台推出 douyin-open-cli 及配套 Skill。本文实测安装、鉴权、检索同行爆款视频、秒级提取文案流程，并梳理 --dry-run 与 --yes 等写操作安全机制。",
+      "url": "https://juejin.cn/post/7715389914153533483",
+      "ts": 1796379471,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "Gemini 杀疯了，反重力给我用爽了！分享 8 个 Antigravity 使用技巧",
+      "summary": "从审后台需求到验收手机页面，分享我实际用过的 8 个 Antigravity 技巧，包括与 Codex 分工、用 /btw 追问、用 /browser 验收，以及在手机上接着聊。",
+      "url": "https://juejin.cn/post/7715326207738265610",
+      "ts": 1796389220,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "数据结构",
+      "summary": "组织和存储数据的方式，如数组、链表、树。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "HTTPS",
-      "summary": "加密版的 HTTP，数据传输更安全，网站标配。",
+      "title": "数组",
+      "summary": "连续存储的一组同类型数据，按下标快速访问。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "IP 地址",
-      "summary": "网络中设备的唯一标识，就像门牌号。",
+      "title": "链表",
+      "summary": "用指针串联的节点序列，插入删除方便，随机访问慢。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "DNS",
-      "summary": "域名解析系统，把域名（如 juejin.cn）翻译成 IP 地址。",
+      "title": "栈",
+      "summary": "后进先出（LIFO）的结构，像一摞盘子。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "客户端-服务器",
-      "summary": "客户端发请求、服务器返回结果的经典架构。",
+      "title": "队列",
+      "summary": "先进先出（FIFO）的结构，像排队。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "API",
-      "summary": "应用程序接口，让不同软件之间互相调用功能或数据。",
+      "title": "哈希表",
+      "summary": "键值对存储，查找速度快，是字典的实现基础。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "JSON",
-      "summary": "一种轻量数据格式，用键值对组织数据，前后端通用。",
+      "title": "算法复杂度",
+      "summary": "衡量算法耗时/占内存随数据量增长的速度（大 O）。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
