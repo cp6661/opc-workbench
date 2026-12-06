@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-06 12:10:11",
-  "updateTs": 1796530211,
+  "updateTime": "2026-12-06 12:18:37",
+  "updateTs": 1796530717,
   "date": "2026-12-06",
   "total": 30,
   "ai_news": [
@@ -126,6 +126,13 @@
       "source": "掘金·技术热文"
     },
     {
+      "title": "赵传在鸿蒙星光盛典上唱响经典老歌",
+      "summary": "热度 25181905",
+      "url": "https://www.toutiao.com/trending/7715817847058039323/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%224%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715817847058039323%22%2C%22hot_board_impr_id%22%3A%22202612061218365506CC5283162BEFEB41%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B5%B5%E4%BC%A0%E5%9C%A8%E9%B8%BF%E8%92%99%E6%98%9F%E5%85%89%E7%9B%9B%E5%85%B8%E4%B8%8A%E5%94%B1%E5%93%8D%E7%BB%8F%E5%85%B8%E8%80%81%E6%AD%8C%22%7D&rank=&style_id=40132&topic_id=7715817847058039323",
+      "ts": 1796530717,
+      "source": "今日热榜"
+    },
+    {
       "title": "MiniMaxM4不用试了，已经用不起了！",
       "summary": "一夜之间，“凤雏”又牛逼起来了！ “好评如潮，股价大涨” 肯定又有一批人吹牛逼，一批人被带坑里了。 我其实本来是想安安静静搞创作去了。耐不住好奇心掏出了我那尘封已久布满灰尘的入门级年订阅账号，然后搞得",
       "url": "https://juejin.cn/post/7715067232682770474",
@@ -158,13 +165,6 @@
       "summary": "抖音开放平台推出 douyin-open-cli 及配套 Skill。本文实测安装、鉴权、检索同行爆款视频、秒级提取文案流程，并梳理 --dry-run 与 --yes 等写操作安全机制。",
       "url": "https://juejin.cn/post/7715389914153533483",
       "ts": 1796379471,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "Gemini 杀疯了，反重力给我用爽了！分享 8 个 Antigravity 使用技巧",
-      "summary": "从审后台需求到验收手机页面，分享我实际用过的 8 个 Antigravity 技巧，包括与 Codex 分工、用 /btw 追问、用 /browser 验收，以及在手机上接着聊。",
-      "url": "https://juejin.cn/post/7715326207738265610",
-      "ts": 1796389220,
       "source": "掘金·技术热文"
     },
     {
