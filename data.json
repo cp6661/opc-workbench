@@ -1,42 +1,14 @@
 {
-  "updateTime": "2026-12-06 12:18:37",
-  "updateTs": 1796530717,
-  "date": "2026-12-06",
+  "updateTime": "2026-12-07 12:25:32",
+  "updateTs": 1796617532,
+  "date": "2026-12-07",
   "total": 30,
   "ai_news": [
     {
-      "title": "🚀 2026 年 11 月 GitHub 十大热门项目排行榜 🔥",
-      "summary": "2026年11月GitHub十大：t3code遥控编码Agent，magpie编排已付费额度，官方Skills与浏览器、视频、SEO、人在回路一并上榜。",
-      "url": "https://juejin.cn/post/7714893392325591067",
-      "ts": 1796285970,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "JetBrains 启动自愿离职计划：AI 冲击下，Kotlin 的未来在哪里",
-      "summary": "2026 年 12 月 2 日，JetBrains 发布了一篇文章： JetBrains at 26: Our Priorities 文章宣布，公司将启动一项自愿离职及支持计划，符合条件的员工可以选择",
-      "url": "https://juejin.cn/post/7714924176699818019",
-      "ts": 1796271833,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "别再用 AI 写计算逻辑了：你的页面卡死，连鼠标都点不动",
-      "summary": "上周，我帮一个同行救火。 他们团队用 AI 赶工了一个数据看板。需求挺复杂：前端要接收几万条原始 JSON，在前端进行多维度的过滤、排序、聚合计算，最后用 ECharts 画出 6 个联动的图表。 在",
-      "url": "https://juejin.cn/post/7714720425897246756",
-      "ts": 1796282708,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "2027 制药行业 ERP 系统架构选型笔记：从 GMP 合规追溯到动态 MCP 接入",
-      "summary": "针对2027年制药业在GMP合规追溯、批次效价核算与智能体协同方面的转型需求，本文以中立行业观察视角对比万达宝（Multiable）、用友、金蝶及浪潮4家主流ERP厂商的核心特点、适用边界与动态MCP能力。",
-      "url": "https://juejin.cn/post/7715034013349642280",
-      "ts": 1796299591,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "当 Harness 标准化后，工程师还剩什么？",
-      "summary": "当 Harness 标准化后，工程师还剩什么？用钱、对、权三个问题重拆 Agent 的工程决策：O(N²) 账单与缓存、工具契约与 Pass^k 评测、三层安全纵深与记忆防投毒，落点是约束优先于指导。",
-      "url": "https://juejin.cn/post/7715045210581221416",
-      "ts": 1796304744,
+      "title": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "summary": "大家好，我是 COCO。 最近和不少打算转 AI Agent 的前后端朋友聊天，发现很多同学在现阶段会有这么个困惑：每天高强度的写各种 Prompt，RAG 比较了解甚至简单搭过，LangChain/",
+      "url": "https://juejin.cn/post/7715083820814778402",
+      "ts": 1796369743,
       "source": "掘金·AI热文"
     },
     {
@@ -47,25 +19,46 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "summary": "大家好，我是 COCO。 最近和不少打算转 AI Agent 的前后端朋友聊天，发现很多同学在现阶段会有这么个困惑：每天高强度的写各种 Prompt，RAG 比较了解甚至简单搭过，LangChain/",
-      "url": "https://juejin.cn/post/7715083820814778402",
-      "ts": 1796369743,
+      "title": "再见 Claude，国模 SOTA 模型来了",
+      "summary": "12 月 3 日晚上，MiniMax 发布了 M4 模型，这是一个 2.74 万亿参数、单 token 激活 660 亿参数、支持百万上下文，同时也是 MiniMax 家的最强模型。 这是唯一可以大规",
+      "url": "https://juejin.cn/post/7715275686123438089",
+      "ts": 1796380022,
       "source": "掘金·AI热文"
     },
     {
-      "title": "当 AI 开始写 UI，我们缺的不是模型，是\"设计词汇\"",
-      "summary": "怎么让 Agent 写出\"像人设计的\"界面？它的答案不是更强的模型，而是——给 Agent 一套设计的语言。",
-      "url": "https://juejin.cn/post/7714718621202038834",
-      "ts": 1796280152,
+      "title": "我是如何在一张2000元的卡上把 Qwen4-35B-A3B 从 8tok/s 调到 80tok/s 的？",
+      "summary": "在 22GB RTX 2080 Ti 上调优 Qwen4-35B-A3B 第一次把 Qwen4-35B-A3B 的上下文拉到 200K，输出速度是 8 tok/s。 风扇很安静，GPU 也没有满载。模",
+      "url": "https://juejin.cn/post/7715284568967462962",
+      "ts": 1796396889,
       "source": "掘金·AI热文"
     },
     {
-      "title": "大模型 LLM",
-      "summary": "用海量数据训练出的语言模型，ChatGPT、DeepSeek、通义都是这类。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
+      "title": "用 SolidJS 复刻 DeepSeek Chat —— 顺便把 ew-solid-ui 拷打了一遍",
+      "summary": "一、起因 ew-solid-ui 到 0.0.9 的时候，文档写了，示例写了，单测也全绿，看起来一片祥和。但我心里清楚，这些东西说明不了太多问题：一个按钮一个页面，一个弹窗一个页面，一个下拉框再一个页",
+      "url": "https://juejin.cn/post/7715263486980440105",
+      "ts": 1796371842,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+      "summary": "过去半年，凡是高强度用 Cursor 、 Codex 或 Claude Code 写过真实中大型系统的工程师，大多经历过同一条情绪曲线。 前两周像开了外挂：一天平推三四个需求，业务代码、单元测试、前端",
+      "url": "https://juejin.cn/post/7715588442160742440",
+      "ts": 1796471912,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "用 Google Antigravity 踩遍登录和环境坑后，我开源了个 30 秒只读体检脚本 + Agent Skill",
+      "summary": "开源了面向 Google Antigravity 的只读体检脚本与 Agent Skill（MIT）：零依赖 Python 3 单行查 IPv4/IPv6 双栈、本地路由与环境变量，支持自动脱敏。",
+      "url": "https://juejin.cn/post/7715275686121914377",
+      "ts": 1796369102,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "Agent Harness 架构演进与核心设计原则：基于 Pi、OpenCode、Hermes、OpenClaw 的对比研究",
+      "summary": "LLM 本身，说穿了是一台\"文本进、文本出\"的机器：读 token，生成 token。它有一个很少被强调的性质——无状态。它不记得上一轮说了什么，也不会因为你多聊几句就改变自己。",
+      "url": "https://juejin.cn/post/7715269542658015266",
+      "ts": 1796376126,
+      "source": "掘金·AI热文"
     },
     {
       "title": "Prompt",
@@ -108,6 +101,13 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "Agent",
+      "summary": "能自主调用工具、拆解任务、多步执行的 AI 应用。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
@@ -119,31 +119,24 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "神技分享：App加锁，App隐藏？苹果官方自带，只需要一个长按",
-      "summary": "最近，发现了一个苹果系统自带的一个逆天神技：任何三方应用，只需要长按选择“需要密码”，就可以隐藏App 或者 给App加锁。iOS18及以上的系统就可以使用。 系统应用大部分不支持： 支持的：相册！！",
-      "url": "https://juejin.cn/post/7714940648910290987",
-      "ts": 1796292076,
+      "title": "删掉 1800 行编排代码后，我用 Agent-Native + 薄 AOP 重写了内容工作台",
+      "summary": "刚给自己的个人内容工作台提了一个退役旧流水线的提交，git show --stat 扫出来的数字有点解压： 删掉的不是陈年死代码，而是我前阵子认真写完、还配齐了五百多行单测的整套自动化内容流水线",
+      "url": "https://juejin.cn/post/7715391159489265664",
+      "ts": 1796460762,
       "source": "掘金·技术热文"
     },
     {
-      "title": "赵传在鸿蒙星光盛典上唱响经典老歌",
-      "summary": "热度 25181905",
-      "url": "https://www.toutiao.com/trending/7715817847058039323/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%224%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715817847058039323%22%2C%22hot_board_impr_id%22%3A%22202612061218365506CC5283162BEFEB41%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B5%B5%E4%BC%A0%E5%9C%A8%E9%B8%BF%E8%92%99%E6%98%9F%E5%85%89%E7%9B%9B%E5%85%B8%E4%B8%8A%E5%94%B1%E5%93%8D%E7%BB%8F%E5%85%B8%E8%80%81%E6%AD%8C%22%7D&rank=&style_id=40132&topic_id=7715817847058039323",
-      "ts": 1796530717,
-      "source": "今日热榜"
+      "title": "Android 面试系列之-lifecycleScope 和 CoroutineScope(Dispatchers.Main)",
+      "summary": "lifecycleScope 和 CoroutineScope(Dispatchers.Main) 有什么区别？ 如果在里面读取 view.width，能拿到真实宽高吗？ 这其实涉及几个知识点： 两种",
+      "url": "https://juejin.cn/post/7715699153422598186",
+      "ts": 1796558100,
+      "source": "掘金·技术热文"
     },
     {
       "title": "MiniMaxM4不用试了，已经用不起了！",
       "summary": "一夜之间，“凤雏”又牛逼起来了！ “好评如潮，股价大涨” 肯定又有一批人吹牛逼，一批人被带坑里了。 我其实本来是想安安静静搞创作去了。耐不住好奇心掏出了我那尘封已久布满灰尘的入门级年订阅账号，然后搞得",
       "url": "https://juejin.cn/post/7715067232682770474",
       "ts": 1796361357,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "2027 年初，uni-app 官方停更，老项目该何去何从？",
-      "summary": "2027 年初 uni-app App 端确认停更，但停更不等于不能用。看清范围、算清成本，再决定是否需要迁移",
-      "url": "https://juejin.cn/post/7714979094500737059",
-      "ts": 1796347825,
       "source": "掘金·技术热文"
     },
     {
@@ -154,10 +147,10 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "因 Google Ads 投流图片太暴露，险些导致谷歌包被下架",
-      "summary": "可最近一次违规警告有点离奇，Google说我们的图片过于暴露，可我们翻遍了Google Play后台都没有找到Google附件里提到的违规图片",
-      "url": "https://juejin.cn/post/7714906316322422827",
-      "ts": 1796303237,
+      "title": "Gemini 杀疯了，反重力给我用爽了！分享 8 个 Antigravity 使用技巧",
+      "summary": "从审后台需求到验收手机页面，分享我实际用过的 8 个 Antigravity 技巧，包括与 Codex 分工、用 /btw 追问、用 /browser 验收，以及在手机上接着聊。",
+      "url": "https://juejin.cn/post/7715326207738265610",
+      "ts": 1796389220,
       "source": "掘金·技术热文"
     },
     {
@@ -168,50 +161,57 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "数据结构",
-      "summary": "组织和存储数据的方式，如数组、链表、树。",
+      "title": "八巨头联署催促抗量子迁移，比特币为什么一度跌至约 52,000 美元？",
+      "summary": "八家科技公司联署催促抗量子迁移，比特币当天跌至约五万二千美元。沿着原帖和逐小时行情，看懂网银与钱包各自要升级什么。",
+      "url": "https://juejin.cn/post/7715106997562064931",
+      "ts": 1796362482,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "排序算法",
+      "summary": "把数据按顺序排列的方法，如快排、冒泡。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "数组",
-      "summary": "连续存储的一组同类型数据，按下标快速访问。",
+      "title": "查找算法",
+      "summary": "在数据中找目标的方法，如二分查找、顺序查找。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "链表",
-      "summary": "用指针串联的节点序列，插入删除方便，随机访问慢。",
+      "title": "编译",
+      "summary": "把源代码整体翻译成机器码的过程，如 C/C++。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "栈",
-      "summary": "后进先出（LIFO）的结构，像一摞盘子。",
+      "title": "解释",
+      "summary": "逐行执行源代码，如 Python、JavaScript。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "队列",
-      "summary": "先进先出（FIFO）的结构，像排队。",
+      "title": "编程语言",
+      "summary": "人与计算机沟通的语言，如 Python、JS、Go。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "哈希表",
-      "summary": "键值对存储，查找速度快，是字典的实现基础。",
+      "title": "数据库",
+      "summary": "有组织地存储和管理数据的系统，如 MySQL、PostgreSQL。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "算法复杂度",
-      "summary": "衡量算法耗时/占内存随数据量增长的速度（大 O）。",
+      "title": "缓存",
+      "summary": "临时存储常用数据以加速访问的机制。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
