@@ -1,28 +1,14 @@
 {
-  "updateTime": "2026-12-10 19:35:07",
-  "updateTs": 1796902507,
-  "date": "2026-12-10",
+  "updateTime": "2026-12-11 20:12:47",
+  "updateTs": 1796991167,
+  "date": "2026-12-11",
   "total": 30,
   "ai_news": [
     {
-      "title": "又一个 Agent 工作台火了！统一管理 Codex、DeepSeek Harness，Antigravity 也能接入。",
-      "summary": "实测开源Agent工作台Orca（stablyai/orca），Bot群组混编Antigravity、Codex、Pi跑通视频创作流水线，梳理核心功能，并从源码拆解双轨协议适配、群组调度与宿主分离。",
-      "url": "https://juejin.cn/post/7716590387704676367",
-      "ts": 1796697062,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "🎯 Prompt 里明明写了 “只输出 JSON” 为什么大模型还是总翻车？",
-      "summary": "前言 Hello~ 大家好，我是FatMii。 做过大模型应用落地的朋友，大概率都在 Prompt 末尾写过同一句话：只输出 JSON。 结构化输出是 LLM 接入业务最基础的一环。无论是把一段自然语",
-      "url": "https://juejin.cn/post/7716471871487901711",
-      "ts": 1796696387,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "opencode都下场做跨平台框架了，你还觉得AI时代应该搞原生吗",
-      "summary": "opencode发布用Rust重写的桌面客户端，同时开源自研跨平台UI框架Rune。性能和内存都不是重点，更值得看的是它给AI留的验收通道，以及AI时代框架选型该把AI友好性放到什么位置。",
-      "url": "https://juejin.cn/post/7716747650695282739",
-      "ts": 1796719532,
+      "title": "Code Review？还Review个球啊！",
+      "summary": "你好呀，我是歪歪。 自从公司开始大力拥抱 AI 之后，内部要求超过 80% 的需求必须使用 AI 辅助开发。 效果确实立竿见影。 大家提交 PR 的频率明显提高，需求交付速度也比以前快了不少。但效率提",
+      "url": "https://juejin.cn/post/7717548407396532267",
+      "ts": 1796909346,
       "source": "掘金·AI热文"
     },
     {
@@ -33,39 +19,46 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "30 分钟跑通，生产环境别翻车：Spring AI + DeepSeek 全栈 AI 客服实战",
-      "summary": "调通 DeepSeek 只要几分钟，真正让人熬夜的是：记忆串话、越权查订单、SSE 憋半天一次性吐全文。本文用 JDK 17、Spring AI、DeepSeek 和 Vue 3，30 分钟搭出演示闭",
-      "url": "https://juejin.cn/post/7716512074034217014",
-      "ts": 1796707950,
+      "title": "一个中医用 Three.js 做了个能玩的 3D 天体模型，解开人体循环千年悖论",
+      "summary": "可体验链接：https://share.traecontent.cn/artifact/689R9LR9BZCC-6 一、一个圈，两种说法 先摆两个都成立的事实。 气机：左升右降。画在纸上，是一个顺时",
+      "url": "https://juejin.cn/post/7716924329208512531",
+      "ts": 1796743261,
       "source": "掘金·AI热文"
     },
     {
-      "title": "DeepSeek Harness 的这 10 个神级插件，用的真爽！",
-      "summary": "结合实际使用体验，推荐 10 个 DeepSeek Harness 插件与开源客户端，涵盖终端多后端切换、桌面侧栏、计划批注、上下文分析、手机接续、聊天机器人和远程桌面。",
-      "url": "https://juejin.cn/post/7716614268880535593",
-      "ts": 1796717481,
+      "title": "Android Studio 更新后 Gradle Sync 突然全挂：一次 NoSuchElementException 的完整排查",
+      "summary": "先说结论 2026-12-08 JetBrains 更新了一份 Gradle 兼容性数据（compatibility.json），把 Gradle 7.x 的条目从所有版本段里删掉了。IDE 在每次",
+      "url": "https://juejin.cn/post/7717217322612555810",
+      "ts": 1796874996,
       "source": "掘金·AI热文"
     },
     {
-      "title": "我们不再怀疑 AI 了，这才是最危险的信号",
-      "summary": "最近，我读到 Addy Osmani 写的一篇英文文章 《Critical thinking w",
-      "url": "https://juejin.cn/post/7716778077447045154",
-      "ts": 1796730918,
+      "title": "如何在 Carbon-based Coding 和 vibe coding 中寻找平衡？",
+      "summary": "自从上半年公司给每个人开通 Codex 会员之后，前两个月，大家似乎都沉浸在 AI 编程带来的快感中，探索各种 Skill、MCP，每天都在接触新的工具和玩法。",
+      "url": "https://juejin.cn/post/7716753843430326315",
+      "ts": 1796744813,
       "source": "掘金·AI热文"
     },
     {
-      "title": "设计和开发全流程打通！纯用AI我搓了一个跨端APP",
-      "summary": "继上次用 AI 搓完小程序之后，我又憋了个大的：这次不用模板、不用脚手架，从第一行代码到发布全程和 AI 结对，搓一个完整的跨端 APP。",
-      "url": "https://juejin.cn/post/7716606322779127842",
-      "ts": 1796714387,
+      "title": "用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱/Hooks 定制与避坑实战手册",
+      "summary": "前言 之前在各大平台发了《用好CC，事半功倍！Claude Code 命令大全，黄金命令推荐、多模型配置、实践指南、Hooks 和踩坑记录大全》后，评论区和私信问得最多的问题就是：“蝎子哥，Googl",
+      "url": "https://juejin.cn/post/7717202523476606976",
+      "ts": 1796809004,
       "source": "掘金·AI热文"
     },
     {
-      "title": "训练",
-      "summary": "用大量数据让模型学习知识的过程，耗时长、烧算力。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
+      "title": "人类的脑力劳动再也不值钱了。",
+      "summary": "一代又一代程序员亲手将AI带到了世间。没想到，初出茅庐、羽翼未丰的AI，第一个就要砸掉全球两千多万程序员的饭碗！ 我们耗尽心血，为搜索引擎、知识图谱、机器学习算法、训练和推理优化框架添砖加瓦。在曾经那",
+      "url": "https://juejin.cn/post/7717572795619442703",
+      "ts": 1796960158,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "刚刚，Gemini 上线 Nano Banana 3，太带劲了。",
+      "summary": "DeepMind Nano Banana 3 上线，接入 Antigravity 生图 Agent，支持分层编辑、透明底与局部改色，新增 8K，API 定价平稳，适合精细图像编辑。",
+      "url": "https://juejin.cn/post/7717519268204691494",
+      "ts": 1796904285,
+      "source": "掘金·AI热文"
     },
     {
       "title": "推理",
@@ -108,6 +101,13 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "机器学习",
+      "summary": "让计算机从数据中自动学习规律，而非手工写规则。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
@@ -119,13 +119,6 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "手把手上手 Orca：用一套开源工作台同时跑 Claude Code、Codex 与 Antigravity",
-      "summary": "手把手上手 Orca：用一套开源工作台同时跑 Claude Code、Codex 与 Antigravity 写代码只开一个 AI 终端的阶段已经过去了。现在更常见的日常是：手头同时有 Claude",
-      "url": "https://juejin.cn/post/7716495265452965915",
-      "ts": 1796643324,
-      "source": "掘金·技术热文"
-    },
-    {
       "title": "Android ProfilingManager ：一个 App 怎么把 ANR 降低 56%，P99 内存降低 35.5%？",
       "summary": "Google 最近分享了一个印度物流平台 Porter 的性能优化案例，里面好几个地方还挺有意思的，至少看起来从实战经验方面挺实用的。 比如 Porter 的司机端经常需要在低端 Android 手机",
       "url": "https://juejin.cn/post/7716813283810541568",
@@ -133,85 +126,92 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "如何在 Carbon-based Coding 和 vibe coding 中寻找平衡？",
-      "summary": "自从上半年公司给每个人开通 Codex 会员之后，前两个月，大家似乎都沉浸在 AI 编程带来的快感中，探索各种 Skill、MCP，每天都在接触新的工具和玩法。",
-      "url": "https://juejin.cn/post/7716753843430326315",
-      "ts": 1796744813,
+      "title": "【Nano Banana 3 实战】小红书妹子大清早私信“终于找到你了”，我以为桃花来了，结果……😭",
+      "summary": "事情是这样的 作为一个常年和代码相依为命、顶着一米八五吴彦祖颜值却依然单身的独立开发，我已经很久没有收到过陌生女孩的主动私信了🆒。 平日里敲代码敲久了，甚至偶尔会觉得屏幕上跳动的报错日志也挺眉清目秀的",
+      "url": "https://juejin.cn/post/7717213995717148714",
+      "ts": 1796877590,
       "source": "掘金·技术热文"
     },
     {
-      "title": "9 个微服务，半年后我亲手合回了 2 个",
-      "summary": "三年前那次拆分，理由我现在还能背出来，但已经说服不了自己了。 团队 6 个人，一个单体，八万来行代码，从打包到部署五分钟。没有三天两头的线上事故，也没有哪个模块把整站拖垮。让我心里不舒服的是当时刷到的",
-      "url": "https://juejin.cn/post/7716496227826843682",
-      "ts": 1796695410,
+      "title": "Flutter 准备重写 Android Hybrid Composition，终于啊！！",
+      "summary": "天啊，Flutter 最近终于想开了，这次终于要删除 RasterThreadMerger 了，Flutter 最近的两个 Android Engine PR #197902 准备在不合并线程的情况下",
+      "url": "https://juejin.cn/post/7717572795618377743",
+      "ts": 1796951391,
       "source": "掘金·技术热文"
     },
     {
-      "title": "原来 SwiftUI 曾经真有开源的念头 -- 肘子的 Swift 周报 #165",
-      "summary": "从 SwiftUI 开源往事与 AI 时代价值谈起，涵盖 Swift 表达式、iCloud 合并、安全区域、可调整窗口迁移、表格性能及 AI 工程治理。",
-      "url": "https://juejin.cn/post/7716495265453899803",
-      "ts": 1796687144,
+      "title": "为什么越来越多人用Kong？",
+      "summary": "前言 前几天技术群有位读者问我：“三哥，公司网关一般用的啥？我们最近在选型，老板让我调研一下Kong，但我看Spring Cloud Gateway用得也挺好，为啥非得折腾？” 我还没开口，群里另一个",
+      "url": "https://juejin.cn/post/7717485594670432266",
+      "ts": 1796889309,
       "source": "掘金·技术热文"
     },
     {
-      "title": "英伟达CFO代班11天获超1亿奖励",
-      "summary": "热度 3203873",
-      "url": "https://www.toutiao.com/trending/7717529223954989595/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717529223954989595%22%2C%22hot_board_impr_id%22%3A%222026121019350617B118F1A91A76BB7E36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E4%BC%9F%E8%BE%BECFO%E4%BB%A3%E7%8F%AD11%E5%A4%A9%E8%8E%B7%E8%B6%851%E4%BA%BF%E5%A5%96%E5%8A%B1%22%7D&rank=&style_id=40132&topic_id=7717529223954989595",
-      "ts": 1796902507,
-      "source": "今日热榜"
+      "title": "小红书 3 万粉后，我为什么决定离职做独立开发",
+      "summary": "距离上次写 2 万粉复盘过去还没多久，我的小红书账号最近到了 3 万粉，很感谢大家一直以来的关注和支持。先给大家看看我目前在各个平台的粉丝数： 平台 目前粉丝数 小红书 3 万 B 站 2.4 万 抖",
+      "url": "https://juejin.cn/post/7717168954562510891",
+      "ts": 1796868416,
+      "source": "掘金·技术热文"
     },
     {
-      "title": "梁文锋为何偏爱机器人“胚胎”",
-      "summary": "热度 1066476",
-      "url": "https://www.toutiao.com/trending/7717526275740405274/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717526275740405274%22%2C%22hot_board_impr_id%22%3A%222026121019350617B118F1A91A76BB7E36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A2%81%E6%96%87%E9%94%8B%E4%B8%BA%E4%BD%95%E5%81%8F%E7%88%B1%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E8%83%9A%E8%83%8E%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7717526275740405274",
-      "ts": 1796902507,
-      "source": "今日热榜"
+      "title": "JDK8、JDK11、JDK17、JDK21和JDK25，到底该选哪个版本？",
+      "summary": "前言 上周有位星球中的球友把企业智能知识库系统下载下来之后，在本地编译不过。 我问他本地环境的JDK是什么版本，他说不知道，反正java -version出来一堆字，没仔细看。 我让他截个图。 打开一",
+      "url": "https://juejin.cn/post/7716868037898485811",
+      "ts": 1796784383,
+      "source": "掘金·技术热文"
     },
     {
-      "title": "DNS 解析",
-      "summary": "把域名解析成 IP 的分层查询系统，常见记录有 A、CNAME、MX、TXT。",
+      "title": "我笔记本的 RTX 4070 解锁后，性能翻倍了！",
+      "summary": "先说结果。 同一台笔记本，同一张 RTX 4070 Laptop，同一版驱动，同样的 140W 功耗上限，只多做了一件事——在系统启动前跑了一个 U 盘里的 EFI 程序： FP16 矩阵乘：46.4",
+      "url": "https://juejin.cn/post/7717120272349265946",
+      "ts": 1796804901,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "缓存穿透/击穿/雪崩",
+      "summary": "查不到的 key 直击数据库 / 热点 key 失效瞬间压垮 / 大批 key 同时失效。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "HTTP 状态码",
-      "summary": "2xx 成功、3xx 重定向、4xx 客户端错误、5xx 服务端错误。",
+      "title": "Redis 持久化",
+      "summary": "RDB 快照适合备份恢复快；AOF 日志更安全，记录每次写操作。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "HTTP/2 与 HTTP/3",
-      "summary": "H2 多路复用解决队头阻塞；H3 基于 QUIC，进一步降低延迟。",
+      "title": "数据库索引",
+      "summary": "用 B+ 树等结构加速查询，代价是写变慢与额外空间，建多了反而拖累性能。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "进程与线程",
-      "summary": "进程是资源分配单位，线程是 CPU 调度单位，线程共享进程内存。",
+      "title": "事务 ACID",
+      "summary": "原子性、一致性、隔离性、持久性，是可靠事务的四个基本保证。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "线程安全",
-      "summary": "多线程并发访问共享数据仍保证结果正确，常用锁、原子类、无锁结构实现。",
+      "title": "事务隔离级别",
+      "summary": "读未提交、读已提交、可重复读、串行化，逐级增强、并发逐级下降。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "死锁四条件",
-      "summary": "互斥、占有且等待、不可抢占、循环等待，破坏任一条件即可避免死锁。",
+      "title": "MVCC",
+      "summary": "多版本并发控制，用版本链实现读写互不阻塞，是 InnoDB 的核心机制。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "虚拟内存",
-      "summary": "给进程提供连续虚拟地址空间，通过页表映射到物理内存，支持隔离。",
+      "title": "SQL 慢查询优化",
+      "summary": "先看执行计划，再补索引、改写语句、拆分大表、加缓存。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
