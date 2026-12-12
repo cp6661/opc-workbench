@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-12 20:24:47",
-  "updateTs": 1797078287,
+  "updateTime": "2026-12-12 20:29:18",
+  "updateTs": 1797078558,
   "date": "2026-12-12",
   "total": 30,
   "ai_news": [
@@ -140,6 +140,13 @@
       "source": "掘金·技术热文"
     },
     {
+      "title": "南京大屠杀史料专题数据库建设启动",
+      "summary": "热度 255080",
+      "url": "https://www.toutiao.com/trending/7718344038893961737/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718344038893961737%22%2C%22hot_board_impr_id%22%3A%222026121220291706BB6A93C722A3B83D50%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E5%8F%B2%E6%96%99%E4%B8%93%E9%A2%98%E6%95%B0%E6%8D%AE%E5%BA%93%E5%BB%BA%E8%AE%BE%E5%90%AF%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7718344038893961737",
+      "ts": 1797078558,
+      "source": "今日热榜"
+    },
+    {
       "title": "为什么越来越多人用Kong？",
       "summary": "前言 前几天技术群有位读者问我：“三哥，公司网关一般用的啥？我们最近在选型，老板让我调研一下Kong，但我看Spring Cloud Gateway用得也挺好，为啥非得折腾？” 我还没开口，群里另一个",
       "url": "https://juejin.cn/post/7717485594670432266",
@@ -158,13 +165,6 @@
       "summary": "有个朋友去面微软，被问到了一道经典的智力题。 那道题有名有姓，叫 \"100 Prisoners in Solitary Cells\"，在微软官方面试题列表里排得上前十。",
       "url": "https://juejin.cn/post/7717510365617635363",
       "ts": 1796906617,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "用 Java 探索 12306 抢票功能",
-      "summary": "前言 本项目是一个 12306 余票监控 / 自动锁座工具，登录真实账号、轮询余票、命中后自动锁座(不支付)，支持开售时刻秒杀。技术栈是 Spring Boot 4.1.1 + Java 17，HTT",
-      "url": "https://juejin.cn/post/7717474183215136809",
-      "ts": 1796890336,
       "source": "掘金·技术热文"
     },
     {
