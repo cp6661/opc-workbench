@@ -1,7 +1,7 @@
 {
-  "updateTime": "2026-12-12 20:29:18",
-  "updateTs": 1797078558,
-  "date": "2026-12-12",
+  "updateTime": "2026-12-13 18:10:01",
+  "updateTs": 1797156601,
+  "date": "2026-12-13",
   "total": 30,
   "ai_news": [
     {
@@ -9,27 +9,6 @@
       "summary": "你好呀，我是歪歪。 自从公司开始大力拥抱 AI 之后，内部要求超过 80% 的需求必须使用 AI 辅助开发。 效果确实立竿见影。 大家提交 PR 的频率明显提高，需求交付速度也比以前快了不少。但效率提",
       "url": "https://juejin.cn/post/7717548407396532267",
       "ts": 1796909346,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "Android Studio 更新后 Gradle Sync 突然全挂：一次 NoSuchElementException 的完整排查",
-      "summary": "先说结论 2026-12-08 JetBrains 更新了一份 Gradle 兼容性数据（compatibility.json），把 Gradle 7.x 的条目从所有版本段里删掉了。IDE 在每次",
-      "url": "https://juejin.cn/post/7717217322612555810",
-      "ts": 1796874996,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "人类的脑力劳动再也不值钱了。",
-      "summary": "一代又一代程序员亲手将AI带到了世间。没想到，初出茅庐、羽翼未丰的AI，第一个就要砸掉全球两千多万程序员的饭碗！ 我们耗尽心血，为搜索引擎、知识图谱、机器学习算法、训练和推理优化框架添砖加瓦。在曾经那",
-      "url": "https://juejin.cn/post/7717572795619442703",
-      "ts": 1796960158,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "刚刚，Gemini 上线 Nano Banana 3，太带劲了。",
-      "summary": "DeepMind Nano Banana 3 上线，接入 Antigravity 生图 Agent，支持分层编辑、透明底与局部改色，新增 8K，API 定价平稳，适合精细图像编辑。",
-      "url": "https://juejin.cn/post/7717519268204691494",
-      "ts": 1796904285,
       "source": "掘金·AI热文"
     },
     {
@@ -47,25 +26,39 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "微软开源神器 Skill Recorder：一款能将屏幕操作录制成AI Skill的桌面应用",
-      "summary": "微软开源工具`skill-recorder`（GitHub 6K+ star），支持 macOS/Windows/Linux，通过录屏+AI分析（Copilot/Whisper等），自动生成标准化..",
-      "url": "https://juejin.cn/post/7717190033090379786",
-      "ts": 1796864735,
+      "title": "刚刚，Gemini 上线 Nano Banana 3，太带劲了。",
+      "summary": "DeepMind Nano Banana 3 上线，接入 Antigravity 生图 Agent，支持分层编辑、透明底与局部改色，新增 8K，API 定价平稳，适合精细图像编辑。",
+      "url": "https://juejin.cn/post/7717519268204691494",
+      "ts": 1796904285,
       "source": "掘金·AI热文"
     },
     {
-      "title": "选错语言重写半年：Rust 还是 Go ？",
-      "summary": "“Rust 还是 Go？”，是这两年后端开发里开始兴起的问题之一，虽然现在国内 Java 依然是绝对主流，但在 AI 时代，我感觉用不了多久，这个选择会越来越多样。",
-      "url": "https://juejin.cn/post/7717195211491590182",
-      "ts": 1796863584,
+      "title": "人类的脑力劳动再也不值钱了。",
+      "summary": "一代又一代程序员亲手将AI带到了世间。没想到，初出茅庐、羽翼未丰的AI，第一个就要砸掉全球两千多万程序员的饭碗！ 我们耗尽心血，为搜索引擎、知识图谱、机器学习算法、训练和推理优化框架添砖加瓦。在曾经那",
+      "url": "https://juejin.cn/post/7717572795619442703",
+      "ts": 1796960158,
       "source": "掘金·AI热文"
     },
     {
-      "title": "RAG",
-      "summary": "检索增强生成，让模型先查外部资料库再回答，减少胡编。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
+      "title": "今年重构最多的居然是模块化",
+      "summary": "随着项目业务越来越多，功能越来越复杂，在堆功能的同时，我们做的最多的居然是模块化重构，接下来我会分享一个我自己做过的模块化重构 把散落的 localStorage key 收进模块 一、从一个函数开始",
+      "url": "https://juejin.cn/post/7717852082158960650",
+      "ts": 1796981174,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！",
+      "summary": "2026 年 12 月 11 日，赶上 OpenAI 成立 11 周年，官方直接放出新旗舰 GPT-6.3 Astra。距离上一代 GPT-6.2 Astra 上线，中间还不到 25 天，呵呵，这速度",
+      "url": "https://juejin.cn/post/7717966830875017266",
+      "ts": 1797048529,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "做完一个临时 HTML 页面发给同事看，怎么就这么难？我用 Cloudflare 撸了个自带加密和自动过期的分享工具",
+      "summary": "开源自部署的 Cloudflare 私有静态分享网关 mshare，一行命令发 HTML/Demo，默认口令保护与 7 天自动过期，支持 AI 一句话部署。",
+      "url": "https://juejin.cn/post/7718076392206483465",
+      "ts": 1797063605,
+      "source": "掘金·AI热文"
     },
     {
       "title": "Agent",
@@ -108,6 +101,13 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "神经网络",
+      "summary": "模仿人脑神经元的数学模型，是深度学习的基础结构。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
@@ -119,20 +119,6 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "本地死活复现不了的线上 Bug，让我扒开了前端监控的底裤",
-      "summary": "凌晨两点，手机震动。 我猛地睁开眼，看到企微群里测试和运营连发了三条 @ 全员：“线上后台又白屏了！客户在骂人！谁能赶紧看看？！” 我揉着眼睛爬起来，熟练地打开电脑，登录 Sentry 监控面板。满屏",
-      "url": "https://juejin.cn/post/7717177930342662185",
-      "ts": 1796865006,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "【Nano Banana 3 实战】小红书妹子大清早私信“终于找到你了”，我以为桃花来了，结果……😭",
-      "summary": "事情是这样的 作为一个常年和代码相依为命、顶着一米八五吴彦祖颜值却依然单身的独立开发，我已经很久没有收到过陌生女孩的主动私信了🆒。 平日里敲代码敲久了，甚至偶尔会觉得屏幕上跳动的报错日志也挺眉清目秀的",
-      "url": "https://juejin.cn/post/7717213995717148714",
-      "ts": 1796877590,
-      "source": "掘金·技术热文"
-    },
-    {
       "title": "TypeScript 创始人使用 MoonBit 实现黎曼猜想证明器",
       "summary": "GitHub 工程副总裁 Luke Hoban 用 MoonBit 写了个 Lean 4 内核，项目叫 MoonLean。 它的用法很直接，把证明文件拖进浏览器，当场复核。 Luke Hoban 做过",
       "url": "https://juejin.cn/post/7717667079604600882",
@@ -140,78 +126,92 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "南京大屠杀史料专题数据库建设启动",
-      "summary": "热度 255080",
-      "url": "https://www.toutiao.com/trending/7718344038893961737/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718344038893961737%22%2C%22hot_board_impr_id%22%3A%222026121220291706BB6A93C722A3B83D50%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E5%8F%B2%E6%96%99%E4%B8%93%E9%A2%98%E6%95%B0%E6%8D%AE%E5%BA%93%E5%BB%BA%E8%AE%BE%E5%90%AF%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7718344038893961737",
-      "ts": 1797078558,
-      "source": "今日热榜"
-    },
-    {
-      "title": "为什么越来越多人用Kong？",
-      "summary": "前言 前几天技术群有位读者问我：“三哥，公司网关一般用的啥？我们最近在选型，老板让我调研一下Kong，但我看Spring Cloud Gateway用得也挺好，为啥非得折腾？” 我还没开口，群里另一个",
-      "url": "https://juejin.cn/post/7717485594670432266",
-      "ts": 1796889309,
+      "title": "我把炒股这件事，做成了一套系统",
+      "summary": "我把炒股这件事，做成了一套系统 有时候看股票挺矛盾的。买之前查了一堆资料，买进去以后却天天盯着涨跌。涨了怕卖早，跌了又觉得再等等。原来的计划，不知不觉就变了。 我做软件开发，遇到这种事情就会想：能不能",
+      "url": "https://juejin.cn/post/7717938508913410083",
+      "ts": 1797055707,
       "source": "掘金·技术热文"
     },
     {
-      "title": "小红书 3 万粉后，我为什么决定离职做独立开发",
-      "summary": "距离上次写 2 万粉复盘过去还没多久，我的小红书账号最近到了 3 万粉，很感谢大家一直以来的关注和支持。先给大家看看我目前在各个平台的粉丝数： 平台 目前粉丝数 小红书 3 万 B 站 2.4 万 抖",
-      "url": "https://juejin.cn/post/7717168954562510891",
-      "ts": 1796868416,
+      "title": "Android 17 QPR2 解读，看下谷歌还有什么花活",
+      "summary": "Google 正式推了 Android 17 QPR2 到了 AOSP，对应的是 SDK 37.2，这次还是又整了不少好东西，比如： App 可以自己定义内存预算 SurfaceView 可以监听帧的",
+      "url": "https://juejin.cn/post/7718207197440507913",
+      "ts": 1797080159,
       "source": "掘金·技术热文"
     },
     {
-      "title": "微软面试题：100个囚徒1个灯泡，没有任何通信，怎么确定所有人都来过？",
-      "summary": "有个朋友去面微软，被问到了一道经典的智力题。 那道题有名有姓，叫 \"100 Prisoners in Solitary Cells\"，在微软官方面试题列表里排得上前十。",
-      "url": "https://juejin.cn/post/7717510365617635363",
-      "ts": 1796906617,
+      "title": "没改一行业务代码，我把一个“卡成狗”的祖传后台从 20 帧拉到了 60 帧",
+      "summary": "前段时间，接手了一个历史悠久的内部后台管理系统。 技术栈是 Vue2 + Element UI，大约 5 万行代码。里面的业务逻辑极其复杂，各种联动、表单、大表格堆在一起。 最要命的是它的性能：只要列",
+      "url": "https://juejin.cn/post/7717523443019055147",
+      "ts": 1796953147,
       "source": "掘金·技术热文"
     },
     {
-      "title": "消息队列",
-      "summary": "解耦生产与消费，用于削峰填谷、异步处理和保证最终一致性。",
+      "title": "手搓一个能看穴位的3D网页：当我把300年前的古书变成了可执行代码",
+      "summary": "可体验链接：https://share.traecontent.cn/artifact/C2I87JC_DQ6S_9 三十秒：从「肺·虚」到身体上的四个点 查一个古法针方，现在只要三步：输入「肺」，选",
+      "url": "https://juejin.cn/post/7717885604922703891",
+      "ts": 1797000803,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "47.8K Star 开源 AI 网关 Magpie 实测：多号 Free 额度池化、智能路由与云服务器部署全指南",
+      "summary": "爱折腾 Coding Agent 的人，多半都被同一个问题折磨过。 电脑里装了一堆工具：Claude Code、Codex、Antigravity CLI、OpenCode、DeepSeek Harn",
+      "url": "https://juejin.cn/post/7717714933547712546",
+      "ts": 1796979150,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "30秒视频一次生成！京东云JoyMaaS上线MAGI-2",
+      "summary": "近日，新一代视频生成模型MAGI-2正式发布。京东云JoyMaaS模型服务平台已第一时间完成模型接入并开放服务，企业用户和开发者可通过统一平台快速调用MAGI-2的视频生成、原生音频生成与局部编辑能力",
+      "url": "https://juejin.cn/post/7717555238781616155",
+      "ts": 1796904165,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "Git 工作流",
+      "summary": "主分支保持稳定，功能分支开发，合并前走 PR + Code Review。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "Kafka 与 RabbitMQ",
-      "summary": "Kafka 高吞吐适合日志流；RabbitMQ 功能丰富适合业务可靠投递。",
+      "title": "Git Rebase vs Merge",
+      "summary": "Rebase 整理出线性历史；Merge 保留分叉，更安全但历史更乱。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "CAP 定理",
-      "summary": "一致性、可用性、分区容错三者不可兼得，分布式系统必须取舍。",
+      "title": "RESTful API",
+      "summary": "用 URL 表示资源、HTTP 方法表示操作，无状态、可缓存、分层。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "负载均衡",
-      "summary": "把请求分摊到多台服务器，常见策略有轮询、最少连接、一致性哈希。",
+      "title": "JWT",
+      "summary": "自包含令牌，服务端不需存会话，常用于前后端分离的鉴权。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "Docker 容器",
-      "summary": "把应用和依赖打包成镜像，一次构建到处运行，比虚拟机轻量。",
+      "title": "OAuth 2.0",
+      "summary": "授权框架，让第三方应用在用户许可下有限访问资源，不接触密码。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "Kubernetes",
-      "summary": "容器编排平台，负责调度、扩缩容、自愈和滚动发布。",
+      "title": "幂等性",
+      "summary": "同一请求执行多次结果一致，是接口重试与消息重复消费的安全前提。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "CI/CD",
-      "summary": "持续集成保证代码可合并，持续交付让发布自动化、小步快跑。",
+      "title": "限流算法",
+      "summary": "固定窗口、滑动窗口、令牌桶、漏桶，保护系统不被突发流量打垮。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
