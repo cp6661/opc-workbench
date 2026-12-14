@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-14 18:55:27",
-  "updateTs": 1797245727,
+  "updateTime": "2026-12-14 19:00:07",
+  "updateTs": 1797246007,
   "date": "2026-12-14",
   "total": 30,
   "ai_news": [
@@ -54,10 +54,10 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "OpenAI 发布 GPT-6.3 As",
-      "summary": "北京时间 12 日凌晨，OpenAI 发布 GPT-6.3 Astra。它在 Terminal-Bench 4.1 上拿到 67.3%，同一张表里 Claude Fable 5.2 是 65.8%；这",
-      "url": "https://juejin.cn/post/7717880494365818943",
-      "ts": 1797033796,
+      "title": "Anthropic 的工程师如何把想法做成 AI 智能体",
+      "summary": "Anthropic 前线部署工程团队与企业客户协作，用五阶段、十三步的可重复流程，把单个智能体从用例遴选、设计、评测与签批一路推进到受监管行业中的生产环境。",
+      "url": "https://juejin.cn/post/7717897013388525577",
+      "ts": 1797029231,
       "source": "掘金·AI热文"
     },
     {
@@ -148,9 +148,9 @@
     },
     {
       "title": "华为站在万亿门前高管为何主动泼冷水",
-      "summary": "热度 27128390",
-      "url": "https://www.toutiao.com/trending/7719080437091405348/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719080437091405348%22%2C%22hot_board_impr_id%22%3A%222026121418552731B6157958467711175D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E4%B8%BA%E7%AB%99%E5%9C%A8%E4%B8%87%E4%BA%BF%E9%97%A8%E5%89%8D%E9%AB%98%E7%AE%A1%E4%B8%BA%E4%BD%95%E4%B8%BB%E5%8A%A8%E6%B3%BC%E5%86%B7%E6%B0%B4%22%7D&rank=&style_id=40132&topic_id=7719080437091405348",
-      "ts": 1797245727,
+      "summary": "热度 22302919",
+      "url": "https://www.toutiao.com/trending/7719080437091405348/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719080437091405348%22%2C%22hot_board_impr_id%22%3A%2220261214190007C6C3EFB03EF670FB9484%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E4%B8%BA%E7%AB%99%E5%9C%A8%E4%B8%87%E4%BA%BF%E9%97%A8%E5%89%8D%E9%AB%98%E7%AE%A1%E4%B8%BA%E4%BD%95%E4%B8%BB%E5%8A%A8%E6%B3%BC%E5%86%B7%E6%B0%B4%22%7D&rank=&style_id=40132&topic_id=7719080437091405348",
+      "ts": 1797246007,
       "source": "今日热榜"
     },
     {
