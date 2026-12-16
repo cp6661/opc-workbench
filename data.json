@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-16 01:03:52",
-  "updateTs": 1797354232,
+  "updateTime": "2026-12-16 18:15:31",
+  "updateTs": 1797416131,
   "date": "2026-12-16",
   "total": 30,
   "ai_news": [
@@ -26,24 +26,10 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践",
-      "summary": "大家好，我是 COCO。 最近在重构自己的网站，想把整个首页设计的更有科技感一点。 我还是非常享受这个过程中，有点回到 25 年之前写 CSS 文章的感觉。当然，这几天重构的过程中，发现一个很有意思的",
-      "url": "https://juejin.cn/post/7718670531814506506",
-      "ts": 1797220843,
-      "source": "掘金·AI热文"
-    },
-    {
       "title": "DS1214顶风更新，勇气可嘉，实力...",
       "summary": "“大肥鱼”选择在这个时间点更新，确实很猛，“肌肉男版梁文峰.jpg”在脑海中浮现。 但是，很可惜“实力不允许啊”，GPT-6.3 Astra 已经是 Next Level 了。 曾经用开源痛击 Clo",
       "url": "https://juejin.cn/post/7719074274628042787",
       "ts": 1797308632,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "GPT-6.3 Astra 重回巅峰，这 10 个玩法让我大开眼界。",
-      "summary": "GPT-6.3 Astra 模型发布了。 它不应该叫 GPT-6.3 Astra，它配得上 GPT-6.5 这个模型编号。 当我的模型列表里面出现了这个模型，我第一个发的指令是这个。",
-      "url": "https://juejin.cn/post/7718798343501971456",
-      "ts": 1797228557,
       "source": "掘金·AI热文"
     },
     {
@@ -54,10 +40,24 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "Mac电脑 Orca 使用入门教程｜接入 DeepSeek Harness（DSH）",
-      "summary": "Mac电脑 Orca 使用入门教程｜接入 DeepSeek Harness（DSH） 一、前置环境清单 Node.js ≥ 22.18（推荐用 nvm 管理，避免 brew node 冲突） Git（",
-      "url": "https://juejin.cn/post/7718256356805279784",
-      "ts": 1797135832,
+      "title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清",
+      "summary": "Skydive 是 OpenAI 在 2026 年 12 月 14 日发布的新功能，内置在 ChatGPT 的 macOS 桌面端里。你说一句话或者打一行字，它就能看着你的屏幕，替你点鼠标......",
+      "url": "https://juejin.cn/post/7719435503519891471",
+      "ts": 1797390661,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践",
+      "summary": "大家好，我是 COCO。 最近在重构自己的网站，想把整个首页设计的更有科技感一点。 我还是非常享受这个过程中，有点回到 25 年之前写 CSS 文章的感觉。当然，这几天重构的过程中，发现一个很有意思的",
+      "url": "https://juejin.cn/post/7718670531814506506",
+      "ts": 1797220843,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "GPT-6.3 Astra 怎么配，才能花更少的钱拿到更好的结果？",
+      "summary": "GPT-6.3 Astra 是 OpenAI 迄今推出的最强模型，可在我看来，95% 的人都没用对。其实只要改几项设置，效果就会大不一样。下面是我的完整配置。👇 GPT-6.3 Astra 配置指南｜",
+      "url": "https://juejin.cn/post/7719326543907241994",
+      "ts": 1797324092,
       "source": "掘金·AI热文"
     },
     {
@@ -119,17 +119,10 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "折腾了好几个富文本编辑器后，我自己基于 Web Component 写了一个",
-      "summary": "它就是浏览器原生支持的自定义标签，不绑定任何运行时。不管项目是 Vue、React、Svelte，还是老 jQuery、纯静态页面，引入一份 JS 直接写标签就能跑，不用写适配器、不用处理框架生命周期",
-      "url": "https://juejin.cn/post/7718271479658135615",
-      "ts": 1797137928,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "AI 都能写代码了，我们真的还需要自己敲、还需要学那一大堆技术吗？",
-      "summary": "AI 都能写代码了，我们真的还需要自己敲、还需要学那一大堆技术吗？上周被人这么问了一句，我没答上来。",
-      "url": "https://juejin.cn/post/7718214018808774666",
-      "ts": 1797081432,
+      "title": "我做了个本地优先的在线工具箱：118 款工具，打开浏览器就能用",
+      "summary": "写代码的人，浏览器里大概都有一排舍不得关的标签页：一个格式化 JSON，一个解码 URL，一个查看 JWT 过期时间，再来一个压缩图片、生成二维码、检查跳转……每个需求都不复杂，但散落在不同网站里，找",
+      "url": "https://juejin.cn/post/7719451481528123392",
+      "ts": 1797395114,
       "source": "掘金·技术热文"
     },
     {
@@ -140,20 +133,6 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "栗子前端技术周刊第 158 期 - TypeScript 7.1 RC、ESM 生态普及、React 十大工具...",
-      "summary": "🌰栗子前端技术周刊第 158 期 (2026.12.07 - 2026.12.13)：浏览前端一周最新消息，学习国内外优秀文章，让我们保持对前端的好奇心。 📰 技术资讯 TypeScript 7.1",
-      "url": "https://juejin.cn/post/7718610604923600937",
-      "ts": 1797209596,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "开源项目|给 DeepSeek Harness 加一个创作工作台和一个精选插件面板",
-      "summary": "现在各种创作者 AI 工具太多，加入了各种短剧之类，没有一款简洁的，冲 MiniMax 等各个平台冲多少用多少的创作者工具，于是我做了一款 DeepSeek Harness 插件和一个精选市场。",
-      "url": "https://juejin.cn/post/7719064515811295283",
-      "ts": 1797296350,
-      "source": "掘金·技术热文"
-    },
-    {
       "title": "2026 JueJinXLab 年度大会｜AI 带来的新生意，12·26 深圳见",
       "summary": "AI 正在改变开发者发现需求、打造产品、获得客户的方式。哪些需求值得投入？一个 AI 应用如何找到第一批付费用户？ 12 月 26 日，掘金 2026 JueJinXLab 年度大会将在广东·深圳举行",
       "url": "https://juejin.cn/post/7718794527990693926",
@@ -161,10 +140,31 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "Kotlin 2.5.0：Swift Export 进入 Beta，Kotlin 与 Swift 终于可以这样协作了",
-      "summary": "最近 Kotlin Multiplatform（KMP）有一个值得 Android 和 iOS 开发者共同关注的消息：从 Kotlin 2.5.0 开始，Swift Export 进入 Beta 阶段",
-      "url": "https://juejin.cn/post/7718594541162446891",
-      "ts": 1797168449,
+      "title": "王毅：中美元首晚宴讨论了芯片等合作",
+      "summary": "热度 16997306",
+      "url": "https://www.toutiao.com/trending/7719834674830249514/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719834674830249514%22%2C%22hot_board_impr_id%22%3A%22202612161815313192210F6AC7308A4DC3%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%8B%E6%AF%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E8%AE%A8%E8%AE%BA%E4%BA%86%E8%8A%AF%E7%89%87%E7%AD%89%E5%90%88%E4%BD%9C%22%7D&rank=&style_id=40132&topic_id=7719834674830249514",
+      "ts": 1797416131,
+      "source": "今日热榜"
+    },
+    {
+      "title": "特朗普：美国愿向中国出口更多芯片",
+      "summary": "热度 3792611",
+      "url": "https://www.toutiao.com/trending/7719755409858235945/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719755409858235945%22%2C%22hot_board_impr_id%22%3A%22202612161815313192210F6AC7308A4DC3%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7719755409858235945",
+      "ts": 1797416131,
+      "source": "今日热榜"
+    },
+    {
+      "title": "GPT-6.3 Astra 重回巅峰，这 10 个玩法让我大开眼界。",
+      "summary": "GPT-6.3 Astra 模型发布了。 它不应该叫 GPT-6.3 Astra，它配得上 GPT-6.5 这个模型编号。 当我的模型列表里面出现了这个模型，我第一个发的指令是这个。",
+      "url": "https://juejin.cn/post/7718798343501971456",
+      "ts": 1797228557,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在",
+      "summary": "昨天（12 月 14 日），DeepSeek 悄悄放了一个新版本：DeepSeek-V4.1-Flash-1214。 网页端、App 和 API（路由名依然是 deepseek-flash）已经无缝切",
+      "url": "https://juejin.cn/post/7719089686044246050",
+      "ts": 1797314187,
       "source": "掘金·技术热文"
     },
     {
