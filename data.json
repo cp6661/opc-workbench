@@ -1,7 +1,7 @@
 {
-  "updateTime": "2026-12-17 11:33:26",
-  "updateTs": 1797478406,
-  "date": "2026-12-17",
+  "updateTime": "2026-12-18 10:36:11",
+  "updateTs": 1797561371,
+  "date": "2026-12-18",
   "total": 30,
   "ai_news": [
     {
@@ -12,13 +12,6 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "用 GPT-6.3 Astra 做实时 3D，重现《江城子·密州出猎》",
-      "summary": "因为之前使用gpt astra 6.2 做了一版江城子·密州出猎，用户看到觉得很土，所以给他换了另外一个风格的3D场景，效果用户很满意。趁着6.3出来了，赶紧捡起这个旧的项目重新试一下。做完后直接一个",
-      "url": "https://juejin.cn/post/7719049794891071514",
-      "ts": 1797295093,
-      "source": "掘金·AI热文"
-    },
-    {
       "title": "DS1214顶风更新，勇气可嘉，实力...",
       "summary": "“大肥鱼”选择在这个时间点更新，确实很猛，“肌肉男版梁文峰.jpg”在脑海中浮现。 但是，很可惜“实力不允许啊”，GPT-6.3 Astra 已经是 Next Level 了。 曾经用开源痛击 Clo",
       "url": "https://juejin.cn/post/7719074274628042787",
@@ -26,10 +19,10 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践",
-      "summary": "大家好，我是 COCO。 最近在重构自己的网站，想把整个首页设计的更有科技感一点。 我还是非常享受这个过程中，有点回到 25 年之前写 CSS 文章的感觉。当然，这几天重构的过程中，发现一个很有意思的",
-      "url": "https://juejin.cn/post/7718670531814506506",
-      "ts": 1797220843,
+      "title": "【GPT-6.3 实战】半夜开持续模式写 3D 游戏，睡醒看到翻倍账单和塑料手感我人麻了😭（附 12 款爆款复现）",
+      "summary": "实测 GPT-6.3 Astra 持续推理模式写 3D 游戏踩坑全记录：详解如何避开 272K 输入 Token 整单翻倍计费悬崖、Blender Python 三段式合批流程，以及补齐土狼时间、顿帧",
+      "url": "https://juejin.cn/post/7719467001668091939",
+      "ts": 1797392997,
       "source": "掘金·AI热文"
     },
     {
@@ -47,13 +40,6 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "从零写一个 RAG Demo：用 Node.js + Ollama + Vectra 搭建本地知识库",
-      "summary": "从零写一个 RAG Demo：用 Node.js + Ollama + Vectra 搭建本地知识库 一、先搞懂：RAG 到底在做什么？ 1.1 从闭卷考试到开卷考试 先说一个最直观的类比。 普通大模",
-      "url": "https://juejin.cn/post/7719467001668223011",
-      "ts": 1797394375,
-      "source": "掘金·AI热文"
-    },
-    {
       "title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在",
       "summary": "昨天（12 月 14 日），DeepSeek 悄悄放了一个新版本：DeepSeek-V4.1-Flash-1214。 网页端、App 和 API（路由名依然是 deepseek-flash）已经无缝切",
       "url": "https://juejin.cn/post/7719089686044246050",
@@ -61,11 +47,18 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "机器学习",
-      "summary": "让计算机从数据中自动学习规律，而非手工写规则。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
+      "title": "从零写一个 RAG Demo：用 Node.js + Ollama + Vectra 搭建本地知识库",
+      "summary": "从零写一个 RAG Demo：用 Node.js + Ollama + Vectra 搭建本地知识库 一、先搞懂：RAG 到底在做什么？ 1.1 从闭卷考试到开卷考试 先说一个最直观的类比。 普通大模",
+      "url": "https://juejin.cn/post/7719467001668223011",
+      "ts": 1797394375,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "48GB 的 Mac 能跑多大的模型？我实测了 5 种 Qwen4 本地部署方案",
+      "summary": "翻一翻最近的对话就能看出，这两秒和近半分钟，哪一个更值得省。查合同里的某条约定，答案可能只有一句，大部分时间都花在等模型读完材料上。给它一份提纲写初稿，情况正好反过来，开头几个字很快就出来了，接下来还",
+      "url": "https://juejin.cn/post/7719373532501753896",
+      "ts": 1797383757,
+      "source": "掘金·AI热文"
     },
     {
       "title": "深度学习",
@@ -108,28 +101,21 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "幻觉",
+      "summary": "模型一本正经地编造不存在的事实，是当前大模型的常见缺陷。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
-    {
-      "title": "前端生成10000页矢量PDF耗时不到10秒，dompdf.js v2.0.9版本性能大提升",
-      "summary": "之前用 dompdf.js 做过一万页的压测：10,000 页 A4 账单在浏览器里直接生成可选中、可复制的矢量 PDF，文件大小大约在 17 MB。v2.0.8 能完整的完成任务，但是导出耗时",
-      "url": "https://juejin.cn/post/7719040580436918313",
-      "ts": 1797261828,
-      "source": "掘金·技术热文"
-    },
     {
       "title": "我做了个本地优先的在线工具箱：118 款工具，打开浏览器就能用",
       "summary": "写代码的人，浏览器里大概都有一排舍不得关的标签页：一个格式化 JSON，一个解码 URL，一个查看 JWT 过期时间，再来一个压缩图片、生成二维码、检查跳转……每个需求都不复杂，但散落在不同网站里，找",
       "url": "https://juejin.cn/post/7719451481528123392",
       "ts": 1797395114,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "2026 JueJinXLab 年度大会｜AI 带来的新生意，12·26 深圳见",
-      "summary": "AI 正在改变开发者发现需求、打造产品、获得客户的方式。哪些需求值得投入？一个 AI 应用如何找到第一批付费用户？ 12 月 26 日，掘金 2026 JueJinXLab 年度大会将在广东·深圳举行",
-      "url": "https://juejin.cn/post/7718794527990693926",
-      "ts": 1797232211,
       "source": "掘金·技术热文"
     },
     {
@@ -140,78 +126,92 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "特朗普：若美不卖 中国很快能造好芯片",
-      "summary": "热度 26514539",
-      "url": "https://www.toutiao.com/trending/7720094208261901887/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720094208261901887%22%2C%22hot_board_impr_id%22%3A%222026121711332674A907BEA486FD219EC9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8B%A5%E7%BE%8E%E4%B8%8D%E5%8D%96+%E4%B8%AD%E5%9B%BD%E5%BE%88%E5%BF%AB%E8%83%BD%E9%80%A0%E5%A5%BD%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7720094208261901887",
-      "ts": 1797478406,
+      "title": "强！GitHub 7.2万 star 开源神器，一行命令让所有软件都能被AI接管！",
+      "summary": "今天给大家分享一个让 AI Agent 直接操控软件的开源项目：CLI-Anything。它干的事很简单，一句话概括：把 Blender、GIMP、LibreOffice 这些普通",
+      "url": "https://juejin.cn/post/7719437342503534618",
+      "ts": 1797387728,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "货拉拉自研热线：架构与落地实践",
+      "summary": "当高成本、低稳定性、弱运营弹性同时成立时，继续「外包黑盒」就不再只是省事，而是把核心通道的控制权长期交出去。自研，成为必要选择。替代供应商通道不是终点，底座可控才是热线长期演进的起点。",
+      "url": "https://juejin.cn/post/7719435503520792591",
+      "ts": 1797399464,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "4.3MB两个小模型, 浏览器里认车牌, 不用服务器",
+      "summary": "先看 demo 跑起来的样子，绿牌、警车两张样图，点一下就出结果： 先给能跑的最小代码，控制台里贴进去就行： 两个模型加一块 4.3MB。全程 CPU，图片不出浏览器。 云 API 按次收费，摄像头一",
+      "url": "https://juejin.cn/post/7719435503519416335",
+      "ts": 1797387510,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "英伟达市值暴涨2.4万亿元",
+      "summary": "热度 25603689",
+      "url": "https://www.toutiao.com/trending/7720408222871326227/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720408222871326227%22%2C%22hot_board_impr_id%22%3A%222026121810361144DBC1C0D1DC187044E1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B8%82%E5%80%BC%E6%9A%B4%E6%B6%A82.4%E4%B8%87%E4%BA%BF%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7720408222871326227",
+      "ts": 1797561371,
       "source": "今日热榜"
     },
     {
-      "title": "GPT-6.3 Astra 重回巅峰，这 10 个玩法让我大开眼界。",
-      "summary": "GPT-6.3 Astra 模型发布了。 它不应该叫 GPT-6.3 Astra，它配得上 GPT-6.5 这个模型编号。 当我的模型列表里面出现了这个模型，我第一个发的指令是这个。",
-      "url": "https://juejin.cn/post/7718798343501971456",
-      "ts": 1797228557,
-      "source": "掘金·技术热文"
+      "title": "中国芯片用系统巧劲破解美国封锁",
+      "summary": "热度 10409683",
+      "url": "https://www.toutiao.com/trending/7720314787317419561/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720314787317419561%22%2C%22hot_board_impr_id%22%3A%222026121810361144DBC1C0D1DC187044E1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E7%94%A8%E7%B3%BB%E7%BB%9F%E5%B7%A7%E5%8A%B2%E7%A0%B4%E8%A7%A3%E7%BE%8E%E5%9B%BD%E5%B0%81%E9%94%81%22%7D&rank=&style_id=40132&topic_id=7720314787317419561",
+      "ts": 1797561371,
+      "source": "今日热榜"
     },
     {
-      "title": "从 GPT-6.3 Astra 的“惨绝人寰”聊起：Java 工程师如何接住长任务、原生音视频与 Agent 洪流",
-      "summary": "一个新模型刷屏，最慌的往往不是竞品，而是接入方：HTTP 超时、Tomcat 线程打满、JSON 解析失败，第二天账单还翻倍。这篇从“惨绝人寰”的梗讲起，拆清原生音视频、Code as Action、",
-      "url": "https://juejin.cn/post/7719110819489841215",
-      "ts": 1797305140,
-      "source": "掘金·技术热文"
+      "title": "中方在美国输华芯片问题上立场明确",
+      "summary": "热度 3465082",
+      "url": "https://www.toutiao.com/trending/7720172061692215858/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720172061692215858%22%2C%22hot_board_impr_id%22%3A%222026121810361144DBC1C0D1DC187044E1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%96%B9%E5%9C%A8%E7%BE%8E%E5%9B%BD%E8%BE%93%E5%8D%8E%E8%8A%AF%E7%89%87%E9%97%AE%E9%A2%98%E4%B8%8A%E7%AB%8B%E5%9C%BA%E6%98%8E%E7%A1%AE%22%7D&rank=&style_id=40132&topic_id=7720172061692215858",
+      "ts": 1797561371,
+      "source": "今日热榜"
     },
     {
-      "title": "【GPT-6.3 实战】半夜开持续模式写 3D 游戏，睡醒看到翻倍账单和塑料手感我人麻了😭（附 12 款爆款复现）",
-      "summary": "实测 GPT-6.3 Astra 持续推理模式写 3D 游戏踩坑全记录：详解如何避开 272K 输入 Token 整单翻倍计费悬崖、Blender Python 三段式合批流程，以及补齐土狼时间、顿帧",
-      "url": "https://juejin.cn/post/7719467001668091939",
-      "ts": 1797392997,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "硬盘",
-      "summary": "长期存储数据的设备，断电不丢失，速度比内存慢。",
+      "title": "HTTPS",
+      "summary": "加密版的 HTTP，数据传输更安全，网站标配。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "二进制",
-      "summary": "只用 0 和 1 表示所有数据，是计算机的底层语言。",
+      "title": "IP 地址",
+      "summary": "网络中设备的唯一标识，就像门牌号。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "操作系统",
-      "summary": "管理硬件和软件资源的系统，如 Windows、macOS、Linux。",
+      "title": "DNS",
+      "summary": "域名解析系统，把域名（如 juejin.cn）翻译成 IP 地址。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "进程",
-      "summary": "运行中的程序实例，是系统分配资源的基本单位。",
+      "title": "客户端-服务器",
+      "summary": "客户端发请求、服务器返回结果的经典架构。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "线程",
-      "summary": "进程内的执行单元，一个进程可有多个线程并行工作。",
+      "title": "API",
+      "summary": "应用程序接口，让不同软件之间互相调用功能或数据。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "文件系统",
-      "summary": "管理文件如何存储、命名、组织的系统，如 NTFS、ext4。",
+      "title": "JSON",
+      "summary": "一种轻量数据格式，用键值对组织数据，前后端通用。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "HTTP",
-      "summary": "网页传输协议，浏览器与服务器通信的基础。",
+      "title": "数据结构",
+      "summary": "组织和存储数据的方式，如数组、链表、树。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
