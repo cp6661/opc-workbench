@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-18 10:36:11",
-  "updateTs": 1797561371,
+  "updateTime": "2026-12-18 10:45:41",
+  "updateTs": 1797561941,
   "date": "2026-12-18",
   "total": 30,
   "ai_news": [
@@ -133,6 +133,13 @@
       "source": "掘金·技术热文"
     },
     {
+      "title": "那些在一个公司死磕了5-10年的人，最后都怎么样了？",
+      "summary": "目录 工作和生活的平衡 顶尖的技术 软实力 职业发展 舒适的工作环境 有竞争力的薪水 最近在知乎上看到一个话题：那些在一个公司死磕了 5-10 年的人最后都怎么样了？ 在互联网红利爆发，人心躁动的今天",
+      "url": "https://juejin.cn/post/7719776017950539810",
+      "ts": 1797433422,
+      "source": "掘金·技术热文"
+    },
+    {
       "title": "货拉拉自研热线：架构与落地实践",
       "summary": "当高成本、低稳定性、弱运营弹性同时成立时，继续「外包黑盒」就不再只是省事，而是把核心通道的控制权长期交出去。自研，成为必要选择。替代供应商通道不是终点，底座可控才是热线长期演进的起点。",
       "url": "https://juejin.cn/post/7719435503520792591",
@@ -148,23 +155,16 @@
     },
     {
       "title": "英伟达市值暴涨2.4万亿元",
-      "summary": "热度 25603689",
-      "url": "https://www.toutiao.com/trending/7720408222871326227/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720408222871326227%22%2C%22hot_board_impr_id%22%3A%222026121810361144DBC1C0D1DC187044E1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B8%82%E5%80%BC%E6%9A%B4%E6%B6%A82.4%E4%B8%87%E4%BA%BF%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7720408222871326227",
-      "ts": 1797561371,
+      "summary": "热度 19126890",
+      "url": "https://www.toutiao.com/trending/7720408222871326227/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720408222871326227%22%2C%22hot_board_impr_id%22%3A%22202612181045406A25A53D0B102CDBC0F7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B8%82%E5%80%BC%E6%9A%B4%E6%B6%A82.4%E4%B8%87%E4%BA%BF%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7720408222871326227",
+      "ts": 1797561941,
       "source": "今日热榜"
     },
     {
-      "title": "中国芯片用系统巧劲破解美国封锁",
-      "summary": "热度 10409683",
-      "url": "https://www.toutiao.com/trending/7720314787317419561/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720314787317419561%22%2C%22hot_board_impr_id%22%3A%222026121810361144DBC1C0D1DC187044E1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E7%94%A8%E7%B3%BB%E7%BB%9F%E5%B7%A7%E5%8A%B2%E7%A0%B4%E8%A7%A3%E7%BE%8E%E5%9B%BD%E5%B0%81%E9%94%81%22%7D&rank=&style_id=40132&topic_id=7720314787317419561",
-      "ts": 1797561371,
-      "source": "今日热榜"
-    },
-    {
-      "title": "中方在美国输华芯片问题上立场明确",
-      "summary": "热度 3465082",
-      "url": "https://www.toutiao.com/trending/7720172061692215858/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720172061692215858%22%2C%22hot_board_impr_id%22%3A%222026121810361144DBC1C0D1DC187044E1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%96%B9%E5%9C%A8%E7%BE%8E%E5%9B%BD%E8%BE%93%E5%8D%8E%E8%8A%AF%E7%89%87%E9%97%AE%E9%A2%98%E4%B8%8A%E7%AB%8B%E5%9C%BA%E6%98%8E%E7%A1%AE%22%7D&rank=&style_id=40132&topic_id=7720172061692215858",
-      "ts": 1797561371,
+      "title": "机器人产业利好不断",
+      "summary": "热度 10497059",
+      "url": "https://www.toutiao.com/trending/7720139146186834470/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720139146186834470%22%2C%22hot_board_impr_id%22%3A%22202612181045406A25A53D0B102CDBC0F7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E4%B8%9A%E5%88%A9%E5%A5%BD%E4%B8%8D%E6%96%AD%22%7D&rank=&style_id=40132&topic_id=7720139146186834470",
+      "ts": 1797561941,
       "source": "今日热榜"
     },
     {
