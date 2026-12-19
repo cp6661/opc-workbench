@@ -1,7 +1,7 @@
 {
-  "updateTime": "2026-12-18 10:45:41",
-  "updateTs": 1797561941,
-  "date": "2026-12-18",
+  "updateTime": "2026-12-19 10:27:32",
+  "updateTs": 1797647252,
+  "date": "2026-12-19",
   "total": 30,
   "ai_news": [
     {
@@ -9,13 +9,6 @@
       "summary": "Skydive 是 OpenAI 在 2026 年 12 月 14 日发布的新功能，内置在 ChatGPT 的 macOS 桌面端里。你说一句话或者打一行字，它就能看着你的屏幕，替你点鼠标......",
       "url": "https://juejin.cn/post/7719435503519891471",
       "ts": 1797390661,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "DS1214顶风更新，勇气可嘉，实力...",
-      "summary": "“大肥鱼”选择在这个时间点更新，确实很猛，“肌肉男版梁文峰.jpg”在脑海中浮现。 但是，很可惜“实力不允许啊”，GPT-6.3 Astra 已经是 Next Level 了。 曾经用开源痛击 Clo",
-      "url": "https://juejin.cn/post/7719074274628042787",
-      "ts": 1797308632,
       "source": "掘金·AI热文"
     },
     {
@@ -33,17 +26,17 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "别再给 AI Agent 安排产品经理、技术总监和程序员了",
-      "summary": "把AI包装成“产品、总监、开发”互相传话，越用越慢还常误报。本文结合本地多Agent控制台踩坑，改用程序自动记账与直查，统计从31秒降到18毫秒，把AI留给真正需要判断的事。",
-      "url": "https://juejin.cn/post/7719149243932852233",
-      "ts": 1797317335,
+      "title": "同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕",
+      "summary": "4 个 AI Agent 同时运行，3:2 的屏幕能带来多少提升？从多窗口分区、代码可视行数，到强光下的屏幕反光、深夜编码和多设备连接，分享明基 RD280UG 一个多月的实际使用体验。",
+      "url": "https://juejin.cn/post/7720206215184007206",
+      "ts": 1797566127,
       "source": "掘金·AI热文"
     },
     {
-      "title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在",
-      "summary": "昨天（12 月 14 日），DeepSeek 悄悄放了一个新版本：DeepSeek-V4.1-Flash-1214。 网页端、App 和 API（路由名依然是 deepseek-flash）已经无缝切",
-      "url": "https://juejin.cn/post/7719089686044246050",
-      "ts": 1797314187,
+      "title": "🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？",
+      "summary": "模型迭代很快，但 \"何为好\" 始终由人定义。**目标工程不是教 Agent 执行，而是搭一套结构，让人类判断沉淀为资产、反复生效。",
+      "url": "https://juejin.cn/post/7719813835267784755",
+      "ts": 1797475401,
       "source": "掘金·AI热文"
     },
     {
@@ -54,18 +47,18 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "48GB 的 Mac 能跑多大的模型？我实测了 5 种 Qwen4 本地部署方案",
-      "summary": "翻一翻最近的对话就能看出，这两秒和近半分钟，哪一个更值得省。查合同里的某条约定，答案可能只有一句，大部分时间都花在等模型读完材料上。给它一份提纲写初稿，情况正好反过来，开头几个字很快就出来了，接下来还",
-      "url": "https://juejin.cn/post/7719373532501753896",
-      "ts": 1797383757,
+      "title": "GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑",
+      "summary": "AI 圈最厉害的技术可能是剪辑：GPT-6.3 封神视频里，3A 城市用了五个工具，隔空打字靠键盘声，静音读唇 90 字只猜中 40 个。附三个问题，帮你识破夸大宣传。",
+      "url": "https://juejin.cn/post/7720228514255011859",
+      "ts": 1797571231,
       "source": "掘金·AI热文"
     },
     {
-      "title": "深度学习",
-      "summary": "用多层神经网络学习的一类机器学习，是现代 AI 的核心。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
+      "title": "一个人+AI真能做出一款游戏？于是我自己试了下...",
+      "summary": "一直看到网上有人说，1天上线小游戏暴论，其实我看到这样的视频我是持怀疑态度的，但是又没有充足的证据，为了验证我是了一下，结果...",
+      "url": "https://juejin.cn/post/7719716624635723791",
+      "ts": 1797433480,
+      "source": "掘金·AI热文"
     },
     {
       "title": "神经网络",
@@ -108,6 +101,13 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "温度 Temperature",
+      "summary": "控制输出随机性的参数，越高越有创意，越低越稳定。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
@@ -119,27 +119,6 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "🙉万字血书教大家在招聘中介绍自己",
-      "summary": "写给每一个在招聘软件上发了 100 条“您好”，收获 0 条回复的人。前段时间有个学弟找我改简历，改完他问我：为什么还是没人理我？我让他把发出去的招呼截图给我看。三十几条，几乎一模一样……",
-      "url": "https://juejin.cn/post/7719405653011300386",
-      "ts": 1797354467,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "强！GitHub 7.2万 star 开源神器，一行命令让所有软件都能被AI接管！",
-      "summary": "今天给大家分享一个让 AI Agent 直接操控软件的开源项目：CLI-Anything。它干的事很简单，一句话概括：把 Blender、GIMP、LibreOffice 这些普通",
-      "url": "https://juejin.cn/post/7719437342503534618",
-      "ts": 1797387728,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "那些在一个公司死磕了5-10年的人，最后都怎么样了？",
-      "summary": "目录 工作和生活的平衡 顶尖的技术 软实力 职业发展 舒适的工作环境 有竞争力的薪水 最近在知乎上看到一个话题：那些在一个公司死磕了 5-10 年的人最后都怎么样了？ 在互联网红利爆发，人心躁动的今天",
-      "url": "https://juejin.cn/post/7719776017950539810",
-      "ts": 1797433422,
-      "source": "掘金·技术热文"
-    },
-    {
       "title": "货拉拉自研热线：架构与落地实践",
       "summary": "当高成本、低稳定性、弱运营弹性同时成立时，继续「外包黑盒」就不再只是省事，而是把核心通道的控制权长期交出去。自研，成为必要选择。替代供应商通道不是终点，底座可控才是热线长期演进的起点。",
       "url": "https://juejin.cn/post/7719435503520792591",
@@ -147,71 +126,92 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "4.3MB两个小模型, 浏览器里认车牌, 不用服务器",
-      "summary": "先看 demo 跑起来的样子，绿牌、警车两张样图，点一下就出结果： 先给能跑的最小代码，控制台里贴进去就行： 两个模型加一块 4.3MB。全程 CPU，图片不出浏览器。 云 API 按次收费，摄像头一",
-      "url": "https://juejin.cn/post/7719435503519416335",
-      "ts": 1797387510,
+      "title": "解除智能体框架的束缚",
+      "summary": "当 Claude 已经能自查时，强制核对、逐步评审和固定流程还值得保留吗？Lance Martin 用客服台评测展示这些做法对成本和表现的影响，并介绍两种审计命令。",
+      "url": "https://juejin.cn/post/7719503864631115811",
+      "ts": 1797403741,
       "source": "掘金·技术热文"
     },
     {
-      "title": "英伟达市值暴涨2.4万亿元",
-      "summary": "热度 19126890",
-      "url": "https://www.toutiao.com/trending/7720408222871326227/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720408222871326227%22%2C%22hot_board_impr_id%22%3A%22202612181045406A25A53D0B102CDBC0F7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B8%82%E5%80%BC%E6%9A%B4%E6%B6%A82.4%E4%B8%87%E4%BA%BF%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7720408222871326227",
-      "ts": 1797561941,
-      "source": "今日热榜"
+      "title": "万字详解企业级 RAG 系统架构",
+      "summary": "为什么上传文档要等几分钟，AI 回答问题却只需几秒？本文跟随一份文档从入库到问答，讲清 RAG 如何切分内容、建立索引，再从海量资料中找出依据，生成带引用的回答。",
+      "url": "https://juejin.cn/post/7719715292876636194",
+      "ts": 1797418037,
+      "source": "掘金·技术热文"
     },
     {
-      "title": "机器人产业利好不断",
-      "summary": "热度 10497059",
-      "url": "https://www.toutiao.com/trending/7720139146186834470/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720139146186834470%22%2C%22hot_board_impr_id%22%3A%22202612181045406A25A53D0B102CDBC0F7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E4%B8%9A%E5%88%A9%E5%A5%BD%E4%B8%8D%E6%96%AD%22%7D&rank=&style_id=40132&topic_id=7720139146186834470",
-      "ts": 1797561941,
-      "source": "今日热榜"
+      "title": "Flutter 重构 iOS PlatformView： UIKit 合成逻辑重新拆分",
+      "summary": "Flutter Engine 最近对 PlatformView 的更新真的很有力度，这次的 #197862 整了一个新的 FlutterPlatformViewCompositor。 以前 Flutt",
+      "url": "https://juejin.cn/post/7719787604895793179",
+      "ts": 1797469690,
+      "source": "掘金·技术热文"
     },
     {
-      "title": "HTTPS",
-      "summary": "加密版的 HTTP，数据传输更安全，网站标配。",
+      "title": "RAG 到底怎么工作？从 Embedding 到生成答案，一次讲透",
+      "summary": "不依赖 LangChain / LlamaIndex，从 Embedding、切块、向量库到生成答案，手搓一个能跑的最小 RAG。包含完整代码、实测结果和上线前的踩坑清单。",
+      "url": "https://juejin.cn/post/7719755498035904550",
+      "ts": 1797415366,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "LangGraph 动态扇出与扇入：从并行拆分到结果汇合",
+      "summary": "LangGraph 动态扇出与扇入实战：用 Send 并行拆任务、用 Reducer 汇合结果，覆盖智能客服多源拉数与工单批量质检",
+      "url": "https://juejin.cn/post/7719517009505009674",
+      "ts": 1797402839,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "重写 vue-sell：24 个组件，又一次拷打ew-solid-ui",
+      "summary": "拿 ew-solid-ui 重写 vue-sell：24 个组件，又一次拷打ew-solid-ui 先说结论 我用 Solid.js + TypeScript + ew-solid-ui 把 vue-",
+      "url": "https://juejin.cn/post/7719695666502991935",
+      "ts": 1797406035,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "数组",
+      "summary": "连续存储的一组同类型数据，按下标快速访问。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "IP 地址",
-      "summary": "网络中设备的唯一标识，就像门牌号。",
+      "title": "链表",
+      "summary": "用指针串联的节点序列，插入删除方便，随机访问慢。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "DNS",
-      "summary": "域名解析系统，把域名（如 juejin.cn）翻译成 IP 地址。",
+      "title": "栈",
+      "summary": "后进先出（LIFO）的结构，像一摞盘子。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "客户端-服务器",
-      "summary": "客户端发请求、服务器返回结果的经典架构。",
+      "title": "队列",
+      "summary": "先进先出（FIFO）的结构，像排队。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "API",
-      "summary": "应用程序接口，让不同软件之间互相调用功能或数据。",
+      "title": "哈希表",
+      "summary": "键值对存储，查找速度快，是字典的实现基础。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "JSON",
-      "summary": "一种轻量数据格式，用键值对组织数据，前后端通用。",
+      "title": "算法复杂度",
+      "summary": "衡量算法耗时/占内存随数据量增长的速度（大 O）。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "数据结构",
-      "summary": "组织和存储数据的方式，如数组、链表、树。",
+      "title": "排序算法",
+      "summary": "把数据按顺序排列的方法，如快排、冒泡。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
