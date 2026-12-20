@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-20 10:08:25",
-  "updateTs": 1797732505,
+  "updateTime": "2026-12-20 10:24:45",
+  "updateTs": 1797733485,
   "date": "2026-12-20",
   "total": 30,
   "ai_news": [
@@ -47,17 +47,17 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "曾经的天才程序员，如今沦为了不会写代码的废物",
-      "summary": "最近发现一件很可怕的事情，我好像越来越不会写代码了。 前几天想手动写个Java接口，打开IDEA，双手放在键盘上，竟然有一种无从下手的感觉。 犹豫了几秒钟，还是默默打开了AI。 算了，有些苦，年",
-      "url": "https://juejin.cn/post/7720563847578861606",
-      "ts": 1797666059,
-      "source": "掘金·AI热文"
-    },
-    {
       "title": "AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样",
       "summary": "AI 写代码的时代，架构反而更重要了。开源 kdev 让 Android、iOS、Flutter、React Native 用同一套分层和类名，并通过 MCP 让 AI Agent 直接上手。",
       "url": "https://juejin.cn/post/7720206324656357410",
       "ts": 1797576964,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "曾经的天才程序员，如今沦为了不会写代码的废物",
+      "summary": "最近发现一件很可怕的事情，我好像越来越不会写代码了。 前几天想手动写个Java接口，打开IDEA，双手放在键盘上，竟然有一种无从下手的感觉。 犹豫了几秒钟，还是默默打开了AI。 算了，有些苦，年",
+      "url": "https://juejin.cn/post/7720563847578861606",
+      "ts": 1797666059,
       "source": "掘金·AI热文"
     },
     {
@@ -162,9 +162,9 @@
     },
     {
       "title": "石宇奇回应逆转击败机器人：压力巨大",
-      "summary": "热度 1547278",
-      "url": "https://www.toutiao.com/trending/7720441375925420042/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720441375925420042%22%2C%22hot_board_impr_id%22%3A%2220261220100825262CA5FF8DEEF403E7C3%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%9F%B3%E5%AE%87%E5%A5%87%E5%9B%9E%E5%BA%94%E9%80%86%E8%BD%AC%E5%87%BB%E8%B4%A5%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%9A%E5%8E%8B%E5%8A%9B%E5%B7%A8%E5%A4%A7%22%7D&rank=&style_id=40132&topic_id=7720441375925420042",
-      "ts": 1797732505,
+      "summary": "热度 1569031",
+      "url": "https://www.toutiao.com/trending/7720441375925420042/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720441375925420042%22%2C%22hot_board_impr_id%22%3A%2220261220102445E8D96847A7122876AFD7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%9F%B3%E5%AE%87%E5%A5%87%E5%9B%9E%E5%BA%94%E9%80%86%E8%BD%AC%E5%87%BB%E8%B4%A5%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%9A%E5%8E%8B%E5%8A%9B%E5%B7%A8%E5%A4%A7%22%7D&rank=&style_id=40132&topic_id=7720441375925420042",
+      "ts": 1797733485,
       "source": "今日热榜"
     },
     {
