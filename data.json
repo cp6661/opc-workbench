@@ -1,7 +1,7 @@
 {
-  "updateTime": "2026-12-20 10:24:45",
-  "updateTs": 1797733485,
-  "date": "2026-12-20",
+  "updateTime": "2026-12-21 10:27:24",
+  "updateTs": 1797820044,
+  "date": "2026-12-21",
   "total": 30,
   "ai_news": [
     {
@@ -9,13 +9,6 @@
       "summary": "4 个 AI Agent 同时运行，3:2 的屏幕能带来多少提升？从多窗口分区、代码可视行数，到强光下的屏幕反光、深夜编码和多设备连接，分享明基 RD280UG 一个多月的实际使用体验。",
       "url": "https://juejin.cn/post/7720206215184007206",
       "ts": 1797566127,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？",
-      "summary": "模型迭代很快，但 \"何为好\" 始终由人定义。**目标工程不是教 Agent 执行，而是搭一套结构，让人类判断沉淀为资产、反复生效。",
-      "url": "https://juejin.cn/post/7719813835267784755",
-      "ts": 1797475401,
       "source": "掘金·AI热文"
     },
     {
@@ -33,6 +26,13 @@
       "source": "掘金·AI热文"
     },
     {
+      "title": "曾经的天才程序员，如今沦为了不会写代码的废物",
+      "summary": "最近发现一件很可怕的事情，我好像越来越不会写代码了。 前几天想手动写个Java接口，打开IDEA，双手放在键盘上，竟然有一种无从下手的感觉。 犹豫了几秒钟，还是默默打开了AI。 算了，有些苦，年",
+      "url": "https://juejin.cn/post/7720563847578861606",
+      "ts": 1797666059,
+      "source": "掘金·AI热文"
+    },
+    {
       "title": "估值 75 亿美元的 Jev，才 3 个月就不火了？",
       "summary": "前阵子，AI 圈几乎每天都在刷一个名字：Jev。 9 月中旬刚露面，才过了 24 天，背后的 TypeSafe AI 就拿了 8.7 亿美元融资，估值直接冲到 75 亿美元。那会儿朋友圈里全是“不废话",
       "url": "https://juejin.cn/post/7720318537223340032",
@@ -47,25 +47,18 @@
       "source": "掘金·AI热文"
     },
     {
+      "title": "为什么越来越多人用Orca？",
+      "summary": "前言 不知道你有没有遇到过这种场景：你同时开着三个终端，一个跑着 Claude Code 在修 bug，一个跑着 Codex 在升依赖，还有一个跑着 Gemini 在写新功能。 三个窗口来回切，切着切",
+      "url": "https://juejin.cn/post/7720915913462366218",
+      "ts": 1797758206,
+      "source": "掘金·AI热文"
+    },
+    {
       "title": "AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样",
       "summary": "AI 写代码的时代，架构反而更重要了。开源 kdev 让 Android、iOS、Flutter、React Native 用同一套分层和类名，并通过 MCP 让 AI Agent 直接上手。",
       "url": "https://juejin.cn/post/7720206324656357410",
       "ts": 1797576964,
       "source": "掘金·AI热文"
-    },
-    {
-      "title": "曾经的天才程序员，如今沦为了不会写代码的废物",
-      "summary": "最近发现一件很可怕的事情，我好像越来越不会写代码了。 前几天想手动写个Java接口，打开IDEA，双手放在键盘上，竟然有一种无从下手的感觉。 犹豫了几秒钟，还是默默打开了AI。 算了，有些苦，年",
-      "url": "https://juejin.cn/post/7720563847578861606",
-      "ts": 1797666059,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "生成式 AI",
-      "summary": "能自动生成文字、图片、代码等内容的人工智能，也叫 AIGC。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
     },
     {
       "title": "预训练",
@@ -108,28 +101,21 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "向量数据库",
+      "summary": "专门存储和检索向量数据的库，是 RAG 的常用组件。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
     {
-      "title": "港大开源 Game-Anything，把想学的知识做成小游戏",
-      "summary": "一车货箱到了仓库，机器人要在耗光电量前把货箱排好。你手里有插入排序、归并排序和快速排序几张牌。要出哪张，得先看看货箱原来有多乱、仓库还有多少空位，因为每比较一次重量就扣一格电。 这是港大 HKUDS",
-      "url": "https://juejin.cn/post/7720093764676911104",
-      "ts": 1797501355,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "前端做 AI 应用，90% 的人卡在流式渲染这一关",
-      "summary": "用户点了\"停止\"，token 还在屏幕上往下滚。 你以为是按钮没绑事件，打开 DevTools 一看：fetch 确实已经 abort 了，请求状态是 canceled——但屏幕上的字还在一个个往外蹦",
-      "url": "https://juejin.cn/post/7719961911341056034",
-      "ts": 1797494018,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "qiankun 3.0：面向现代浏览器的微前端运行时",
-      "summary": "从 2019 年 1.0 开源、2020 年 2.0 转向「微应用加载器」到现在，qiankun 为大量中后台应用提供了微前端能力。但 2.x 毕竟是当年面向 Webpack UMD 和 IE 兼容期",
-      "url": "https://juejin.cn/post/7720049581874724898",
-      "ts": 1797500458,
+      "title": "不用买 $99 苹果证书，我做了一个工具解决 Electron 跨平台应用内自动更新",
+      "summary": "写 Electron 桌面应用不想买 $99 苹果开发者证书？开源工具 ERK 用 Sparkle + EdDSA 实现 macOS 免证书自动更新，并打通三端构建与原子发布。",
+      "url": "https://juejin.cn/post/7720145818411171882",
+      "ts": 1797561166,
       "source": "掘金·技术热文"
     },
     {
@@ -140,6 +126,13 @@
       "source": "掘金·技术热文"
     },
     {
+      "title": "Claude 这野心有点大啊，连编程语言都自己搞上了！",
+      "summary": "你好，我是小 G。 Anthropic 最近开源了一门新的系统编程语言，叫 Rattle。 Claude 这野心有点大啊，连编程语言都自己搞上了。 先给大家看个 15 秒的动图。 挖掉一个方块，放上盏",
+      "url": "https://juejin.cn/post/7720822665620865066",
+      "ts": 1797752523,
+      "source": "掘金·技术热文"
+    },
+    {
       "title": "不预测下一个词：JEPA 全景拆解，从 I-JEPA 到 H-JEPA",
       "summary": "从 2022 年 62 页立场论文到 2026 年 H-JEPA 开源，系统拆解 JEPA 的预测对象、三网络架构、表征坍塌四代解法，以及它与 LLM 的路线之争和三条检验标准。",
       "url": "https://juejin.cn/post/7720444547286056975",
@@ -147,71 +140,78 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！",
-      "summary": "现在用 AI Agent 写代码，已经不稀奇了。 Claude Code、Codex 这类 Agent，很多人一天到晚开着用。用一个已经不够了，不少人同时跑三四个Agent",
-      "url": "https://juejin.cn/post/7720133947695530024",
-      "ts": 1797557141,
+      "title": "用天气接口做一个实时天气页面（JS 实战，附完整代码）",
+      "summary": "一、结论 天气页面不难，但接口的行为和你想的不一样： extensions=all 并不是“base + 预报”，它只返回预报，不返回实时天气 接口有频率限制，连续请求会返回 API rate lim",
+      "url": "https://juejin.cn/post/7720151342279442474",
+      "ts": 1797564678,
       "source": "掘金·技术热文"
     },
     {
-      "title": "花了 3 天，我做了个 DeepSeek Harness 插件推荐站，开源了！",
-      "summary": "你好，我是小 G，JavaGuide 作者。 到了饭点，你让 DeepSeek Harness 跑的测试还没结束。想下楼吃个饭，顺便用手机看看进度，有报错就接着问两句。 该装哪个插件？ 搜一下“手机”",
-      "url": "https://juejin.cn/post/7720087762707578915",
-      "ts": 1797512697,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "石宇奇回应逆转击败机器人：压力巨大",
-      "summary": "热度 1569031",
-      "url": "https://www.toutiao.com/trending/7720441375925420042/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720441375925420042%22%2C%22hot_board_impr_id%22%3A%2220261220102445E8D96847A7122876AFD7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%9F%B3%E5%AE%87%E5%A5%87%E5%9B%9E%E5%BA%94%E9%80%86%E8%BD%AC%E5%87%BB%E8%B4%A5%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%9A%E5%8E%8B%E5%8A%9B%E5%B7%A8%E5%A4%A7%22%7D&rank=&style_id=40132&topic_id=7720441375925420042",
-      "ts": 1797733485,
+      "title": "特朗普说芯片产自中国台湾意味什么",
+      "summary": "热度 3333066",
+      "url": "https://www.toutiao.com/trending/7721548427598761510/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721548427598761510%22%2C%22hot_board_impr_id%22%3A%2220261221102723B80B6B2D530AA374DEBC%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%8A%AF%E7%89%87%E4%BA%A7%E8%87%AA%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E6%84%8F%E5%91%B3%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7721548427598761510",
+      "ts": 1797820044,
       "source": "今日热榜"
     },
     {
-      "title": "查找算法",
-      "summary": "在数据中找目标的方法，如二分查找、顺序查找。",
+      "title": "如何稳定的用Codex CLI、Claude Code、Antigravity CLI？",
+      "summary": "最近封号比较严重，大家都在咨询和反馈如何稳定的用海外如 Codex、Claude Code、Antigravity CLI / agy 等 Agent 工具，于是我将流程整理为 SKILL。",
+      "url": "https://juejin.cn/post/7720893394038374441",
+      "ts": 1797753879,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
+      "summary": "ChatGPT 变笨了吗？社区里 6 种降智检测法，糖果题答案 21，有一半的「变笨」其实是额度用完的回落。",
+      "url": "https://juejin.cn/post/7720539858326650890",
+      "ts": 1797645321,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "后端",
+      "summary": "服务器端逻辑，处理数据、接口、权限。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "编译",
-      "summary": "把源代码整体翻译成机器码的过程，如 C/C++。",
+      "title": "全栈",
+      "summary": "同时掌握前端和后端开发。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "解释",
-      "summary": "逐行执行源代码，如 Python、JavaScript。",
+      "title": "Git",
+      "summary": "版本控制工具，记录代码改动、支持协作。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "编程语言",
-      "summary": "人与计算机沟通的语言，如 Python、JS、Go。",
+      "title": "开源",
+      "summary": "源代码公开，允许自由使用和修改。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "数据库",
-      "summary": "有组织地存储和管理数据的系统，如 MySQL、PostgreSQL。",
+      "title": "云计算",
+      "summary": "通过网络按需租用计算资源，而非自购服务器。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "缓存",
-      "summary": "临时存储常用数据以加速访问的机制。",
+      "title": "环境变量",
+      "summary": "存系统/程序配置的变量，如路径、密钥。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "前端",
-      "summary": "用户直接看到和交互的部分，即 HTML/CSS/JS。",
+      "title": "终端",
+      "summary": "命令行界面，用文本命令操作电脑。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
