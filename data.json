@@ -1,49 +1,14 @@
 {
-  "updateTime": "2026-12-21 10:42:36",
-  "updateTs": 1797820956,
-  "date": "2026-12-21",
+  "updateTime": "2026-12-22 12:03:15",
+  "updateTs": 1797912195,
+  "date": "2026-12-22",
   "total": 30,
   "ai_news": [
-    {
-      "title": "同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕",
-      "summary": "4 个 AI Agent 同时运行，3:2 的屏幕能带来多少提升？从多窗口分区、代码可视行数，到强光下的屏幕反光、深夜编码和多设备连接，分享明基 RD280UG 一个多月的实际使用体验。",
-      "url": "https://juejin.cn/post/7720206215184007206",
-      "ts": 1797566127,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑",
-      "summary": "AI 圈最厉害的技术可能是剪辑：GPT-6.3 封神视频里，3A 城市用了五个工具，隔空打字靠键盘声，静音读唇 90 字只猜中 40 个。附三个问题，帮你识破夸大宣传。",
-      "url": "https://juejin.cn/post/7720228514255011859",
-      "ts": 1797571231,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "2027：AI 迎来十倍加速",
-      "summary": "AI 能力增长得有多快，企业又能跟上多少？硅谷投资人 Elad Gil 从智能体蜂群、组织重塑和科研突破谈起，解释他为什么看好 2027 年。",
-      "url": "https://juejin.cn/post/7720244161286897679",
-      "ts": 1797577438,
-      "source": "掘金·AI热文"
-    },
     {
       "title": "曾经的天才程序员，如今沦为了不会写代码的废物",
       "summary": "最近发现一件很可怕的事情，我好像越来越不会写代码了。 前几天想手动写个Java接口，打开IDEA，双手放在键盘上，竟然有一种无从下手的感觉。 犹豫了几秒钟，还是默默打开了AI。 算了，有些苦，年",
       "url": "https://juejin.cn/post/7720563847578861606",
       "ts": 1797666059,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "估值 75 亿美元的 Jev，才 3 个月就不火了？",
-      "summary": "前阵子，AI 圈几乎每天都在刷一个名字：Jev。 9 月中旬刚露面，才过了 24 天，背后的 TypeSafe AI 就拿了 8.7 亿美元融资，估值直接冲到 75 亿美元。那会儿朋友圈里全是“不废话",
-      "url": "https://juejin.cn/post/7720318537223340032",
-      "ts": 1797582203,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "刚刚，Gemini Helium正式发布， 免费使用！",
-      "summary": "你好，我是小 G。 Google 刚发布了新模型 Gemini Helium，这次也开放给了 Gemini 免费用户。 不过，大家也别抱太大的希望。 Helium 本来就是 Gemini 家族里体量偏",
-      "url": "https://juejin.cn/post/7720477902139965480",
-      "ts": 1797647486,
       "source": "掘金·AI热文"
     },
     {
@@ -54,18 +19,46 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样",
-      "summary": "AI 写代码的时代，架构反而更重要了。开源 kdev 让 Android、iOS、Flutter、React Native 用同一套分层和类名，并通过 MCP 让 AI Agent 直接上手。",
-      "url": "https://juejin.cn/post/7720206324656357410",
-      "ts": 1797576964,
+      "title": "Claude 这野心有点大啊，连编程语言都自己搞上了！",
+      "summary": "你好，我是小 G。 Anthropic 最近开源了一门新的系统编程语言，叫 Rattle。 Claude 这野心有点大啊，连编程语言都自己搞上了。 先给大家看个 15 秒的动图。 挖掉一个方块，放上盏",
+      "url": "https://juejin.cn/post/7720822665620865066",
+      "ts": 1797752523,
       "source": "掘金·AI热文"
     },
     {
-      "title": "预训练",
-      "summary": "模型先在通用海量数据上大规模学习，打下基础能力。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
+      "title": "2027 年，AI 将加速十倍",
+      "summary": "Elad Gil 展望 2027 年 AI 的指数级加速，探讨智能体协作、企业变革、科学突破，以及个人与组织面临的机遇与挑战。",
+      "url": "https://juejin.cn/post/7721267154368282664",
+      "ts": 1797821499,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
+      "summary": "拆解 Claude Code 两大工程升级：SEP-2640 Skills over MCP 三层按需加载与安全隔离，以及 /eval-builder 回放历史 Bug 量化 REVIEW.md。",
+      "url": "https://juejin.cn/post/7720948298132504614",
+      "ts": 1797773972,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "Gemini agent 免费了，值得用吗？四个国家能用、15 个任务同时跑，我把免费档的边界翻了一遍",
+      "summary": "Google 把个人版 Personal Agent 免费了：美加澳韩四国、15 个任务同时跑、五层防护。哪些能力只有美国有，哪些只是厂商自报，一条条翻。",
+      "url": "https://juejin.cn/post/7720594378990141466",
+      "ts": 1797670557,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？",
+      "summary": "前几篇咱们聊了 Prefill 与 Decode 的分工、KV Cache 的空间换时间，还有 TTFT、ITL 这些度量衡。但说到底，软件写得再花哨，最后全得落在物理芯片上跑...",
+      "url": "https://juejin.cn/post/7721301601008992266",
+      "ts": 1797829783,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "Codex、Claude Code、DSH 省 Token 神器火了！暴涨至 4.3 万 Star。",
+      "summary": "你好，我是小 G。我发现身边不少朋友在使用 AI 编程的时候，除了关心模型写代码的能力，还挺关心使用成本的。 尤其是关注我的不少学生朋友，每个月拿出几百块钱订阅 AI 编程工具，确实是一笔不小的开销，",
+      "url": "https://juejin.cn/post/7721546107588050963",
+      "ts": 1797845096,
+      "source": "掘金·AI热文"
     },
     {
       "title": "微调 Fine-tuning",
@@ -108,110 +101,117 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "Transformer",
+      "summary": "当前主流大模型的底层架构，靠注意力机制处理序列。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
     {
-      "title": "不用买 $99 苹果证书，我做了一个工具解决 Electron 跨平台应用内自动更新",
-      "summary": "写 Electron 桌面应用不想买 $99 苹果开发者证书？开源工具 ERK 用 Sparkle + EdDSA 实现 macOS 免证书自动更新，并打通三端构建与原子发布。",
-      "url": "https://juejin.cn/post/7720145818411171882",
-      "ts": 1797561166,
+      "title": "Flutter 官方要把 Android 和 iOS 也做成可插拔平台了，这对鸿蒙意味着什么？",
+      "summary": "Flutter 现在适配鸿蒙有个挺别扭的地方，为了让业务只维护一份代码，底下先得有人维护两套 Flutter。 平时写业务可能还没什么感觉，一到升级的时候就很明显了，比如官方刚好修了一个你等了很久的",
+      "url": "https://juejin.cn/post/7721175831317970995",
+      "ts": 1797815156,
       "source": "掘金·技术热文"
     },
     {
-      "title": "从 17 到 88 tok/s：8GB 显卡跑 Qwen4-35B 的 Basalt 部署实录",
-      "summary": "同一台 8GB 显卡，同一个 Qwen4-35B 模型：Strata 仅 17 tok/s，换 Basalt 跑到 58–88 tok/s，加载 17.5 秒、上下文 256K。附三个坑与复现清单。",
-      "url": "https://juejin.cn/post/7720103820781436970",
-      "ts": 1797515511,
+      "title": "设计师发来的 5MB 大图，前端 30 秒压到 159KB",
+      "summary": "5.29MB 设计稿切图怎么 30 秒救活？无头 Chrome 全矩阵实测：canvas 转 WebP q0.7 压到 159KB（34 倍、MAE 1.97），附质量拐点曲线、缩放对照、PNG 重编码反涨 60%、AVIF 静默回退实测，",
+      "url": "https://juejin.cn/post/7721386713448972330",
+      "ts": 1797836335,
       "source": "掘金·技术热文"
     },
     {
-      "title": "Claude 这野心有点大啊，连编程语言都自己搞上了！",
-      "summary": "你好，我是小 G。 Anthropic 最近开源了一门新的系统编程语言，叫 Rattle。 Claude 这野心有点大啊，连编程语言都自己搞上了。 先给大家看个 15 秒的动图。 挖掉一个方块，放上盏",
-      "url": "https://juejin.cn/post/7720822665620865066",
-      "ts": 1797752523,
+      "title": "流式 Hash 与普通 Hash：有什么区别，前端如何处理？",
+      "summary": "在文件上传、秒传、断点续传等场景中，前端经常需要计算文件的 Hash。文件较小时，直接读取整个文件再计算比较简单；文件较大时，这种做法可能占用较多内存，甚至造成页面卡顿。 这时就需要理解“普通 Has",
+      "url": "https://juejin.cn/post/7720699515728412706",
+      "ts": 1797722310,
       "source": "掘金·技术热文"
     },
     {
-      "title": "不预测下一个词：JEPA 全景拆解，从 I-JEPA 到 H-JEPA",
-      "summary": "从 2022 年 62 页立场论文到 2026 年 H-JEPA 开源，系统拆解 JEPA 的预测对象、三网络架构、表征坍塌四代解法，以及它与 LLM 的路线之争和三条检验标准。",
-      "url": "https://juejin.cn/post/7720444547286056975",
-      "ts": 1797599166,
+      "title": "Kotlin 2.5.0 新特性实战：几个值得关注的语言变化",
+      "summary": "--- theme: channing-cyan --- Kotlin 2.5.0 带来了不少值得关注的语言变化。 这次挑选几个值得研究的特性，通过代码在 Android 项目中进行验证。 1. **",
+      "url": "https://juejin.cn/post/7720858163885932607",
+      "ts": 1797769448,
       "source": "掘金·技术热文"
     },
     {
-      "title": "用天气接口做一个实时天气页面（JS 实战，附完整代码）",
-      "summary": "一、结论 天气页面不难，但接口的行为和你想的不一样： extensions=all 并不是“base + 预报”，它只返回预报，不返回实时天气 接口有频率限制，连续请求会返回 API rate lim",
-      "url": "https://juejin.cn/post/7720151342279442474",
-      "ts": 1797564678,
+      "title": "AI 时代，前端怎么转型大前端？聊聊我上手 iOS 和 Android 的经历",
+      "summary": "AI 时代，前端怎么转型大前端？聊聊我上手 iOS 和 Android 的经历 最近一段时间，我这个写前端的，电脑上同时开着 VS Code、Xcode 和 Android Studio。 起因很简单",
+      "url": "https://juejin.cn/post/7720699515729133602",
+      "ts": 1797738404,
       "source": "掘金·技术热文"
     },
     {
-      "title": "特朗普说芯片产自中国台湾意味什么",
-      "summary": "热度 4558185",
-      "url": "https://www.toutiao.com/trending/7721548427598761510/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721548427598761510%22%2C%22hot_board_impr_id%22%3A%2220261221104236A4240EAA3B220C5EDB1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%8A%AF%E7%89%87%E4%BA%A7%E8%87%AA%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E6%84%8F%E5%91%B3%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7721548427598761510",
-      "ts": 1797820956,
+      "title": "手撕完 Transformer 就能训 GPT 了？我踩完过拟合、扩数据、消融的坑给你看",
+      "summary": "咱们把 RoPE、RMSNorm、SwiGLU、多头注意力（带 GQA）和 KV Cache 这些零件一个个手搓了出来。这一篇先把它们拼成一个手搓版 MiniGPT，然后搬上 4090 显卡训练",
+      "url": "https://juejin.cn/post/7720654631596294179",
+      "ts": 1797693544,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "黄仁勋年终信：英伟达将走向太空计算",
+      "summary": "热度 398773",
+      "url": "https://www.toutiao.com/trending/7721895758718307867/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721895758718307867%22%2C%22hot_board_impr_id%22%3A%22202612221203157B9FF6CBAA625A773690%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B9%B4%E7%BB%88%E4%BF%A1%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B0%86%E8%B5%B0%E5%90%91%E5%A4%AA%E7%A9%BA%E8%AE%A1%E7%AE%97%22%7D&rank=&style_id=40132&topic_id=7721895758718307867",
+      "ts": 1797912195,
       "source": "今日热榜"
     },
     {
-      "title": "如何稳定的用Codex CLI、Claude Code、Antigravity CLI？",
-      "summary": "最近封号比较严重，大家都在咨询和反馈如何稳定的用海外如 Codex、Claude Code、Antigravity CLI / agy 等 Agent 工具，于是我将流程整理为 SKILL。",
-      "url": "https://juejin.cn/post/7720893394038374441",
-      "ts": 1797753879,
+      "title": "三年同事，一场离别，以及一份小小的礼物",
+      "summary": "好久没有来掘金逛逛了。 最近一直在忙手上的几个小项目，每天基本上就是睡觉、吃饭、约客户、沟通需求。虽然生活被工作填得满满当当，过得也算充实，但总觉得少了几分乐趣。 最近公司依然在不断地裁员、优化，今天",
+      "url": "https://juejin.cn/post/7721565747106316323",
+      "ts": 1797848189,
       "source": "掘金·技术热文"
     },
     {
-      "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
-      "summary": "ChatGPT 变笨了吗？社区里 6 种降智检测法，糖果题答案 21，有一半的「变笨」其实是额度用完的回落。",
-      "url": "https://juejin.cn/post/7720539858326650890",
-      "ts": 1797645321,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "后端",
-      "summary": "服务器端逻辑，处理数据、接口、权限。",
+      "title": "端口",
+      "summary": "网络服务的入口编号，如网页常用 80、443。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "全栈",
-      "summary": "同时掌握前端和后端开发。",
+      "title": "请求/响应",
+      "summary": "客户端发请求、服务器返回响应的完整交互。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "Git",
-      "summary": "版本控制工具，记录代码改动、支持协作。",
+      "title": "数据序列化",
+      "summary": "把数据转成可存储/传输的格式，如 JSON 文本。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "开源",
-      "summary": "源代码公开，允许自由使用和修改。",
+      "title": "TCP 三次握手",
+      "summary": "建立连接时 SYN、SYN-ACK、ACK 三次交互，确认双方收发能力正常。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "云计算",
-      "summary": "通过网络按需租用计算资源，而非自购服务器。",
+      "title": "TCP 四次挥手",
+      "summary": "断开连接需双方各自关闭发送通道，因此是全双工的四次交互。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "环境变量",
-      "summary": "存系统/程序配置的变量，如路径、密钥。",
+      "title": "HTTPS 与 TLS",
+      "summary": "HTTP 之上加 TLS 加密层防窃听篡改；握手阶段协商密钥并校验证书。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "终端",
-      "summary": "命令行界面，用文本命令操作电脑。",
+      "title": "DNS 解析",
+      "summary": "把域名解析成 IP 的分层查询系统，常见记录有 A、CNAME、MX、TXT。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
