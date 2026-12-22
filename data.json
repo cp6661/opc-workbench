@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-22 12:03:15",
-  "updateTs": 1797912195,
+  "updateTime": "2026-12-22 12:17:57",
+  "updateTs": 1797913077,
   "date": "2026-12-22",
   "total": 30,
   "ai_news": [
@@ -154,18 +154,18 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "黄仁勋年终信：英伟达将走向太空计算",
-      "summary": "热度 398773",
-      "url": "https://www.toutiao.com/trending/7721895758718307867/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721895758718307867%22%2C%22hot_board_impr_id%22%3A%22202612221203157B9FF6CBAA625A773690%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B9%B4%E7%BB%88%E4%BF%A1%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B0%86%E8%B5%B0%E5%90%91%E5%A4%AA%E7%A9%BA%E8%AE%A1%E7%AE%97%22%7D&rank=&style_id=40132&topic_id=7721895758718307867",
-      "ts": 1797912195,
-      "source": "今日热榜"
+      "title": "Android CLI 又更新了！40+ skills、77% 提速、自操作UI",
+      "summary": "前言 近日，Google 的 agent-first 命令行工具Android CLI 又进行了大更新： Agent 看UI：语义化操作 UI 官方 Agent 插件：Antigravity / Cl",
+      "url": "https://juejin.cn/post/7721150596523425802",
+      "ts": 1797818725,
+      "source": "掘金·技术热文"
     },
     {
-      "title": "三年同事，一场离别，以及一份小小的礼物",
-      "summary": "好久没有来掘金逛逛了。 最近一直在忙手上的几个小项目，每天基本上就是睡觉、吃饭、约客户、沟通需求。虽然生活被工作填得满满当当，过得也算充实，但总觉得少了几分乐趣。 最近公司依然在不断地裁员、优化，今天",
-      "url": "https://juejin.cn/post/7721565747106316323",
-      "ts": 1797848189,
-      "source": "掘金·技术热文"
+      "title": "特朗普涉台芯片言论引发不同解读",
+      "summary": "热度 899741",
+      "url": "https://www.toutiao.com/trending/7721500153731465737/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721500153731465737%22%2C%22hot_board_impr_id%22%3A%2220261222121756080880A025D6CA51C08C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8F%B0%E8%8A%AF%E7%89%87%E8%A8%80%E8%AE%BA%E5%BC%95%E5%8F%91%E4%B8%8D%E5%90%8C%E8%A7%A3%E8%AF%BB%22%7D&rank=&style_id=40132&topic_id=7721500153731465737",
+      "ts": 1797913077,
+      "source": "今日热榜"
     },
     {
       "title": "端口",
