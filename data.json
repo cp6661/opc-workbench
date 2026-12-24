@@ -1,49 +1,14 @@
 {
-  "updateTime": "2026-12-23 11:40:13",
-  "updateTs": 1797997213,
-  "date": "2026-12-23",
+  "updateTime": "2026-12-24 11:34:54",
+  "updateTs": 1798083294,
+  "date": "2026-12-24",
   "total": 30,
   "ai_news": [
-    {
-      "title": "为什么越来越多人用Orca？",
-      "summary": "前言 不知道你有没有遇到过这种场景：你同时开着三个终端，一个跑着 Claude Code 在修 bug，一个跑着 Codex 在升依赖，还有一个跑着 Gemini 在写新功能。 三个窗口来回切，切着切",
-      "url": "https://juejin.cn/post/7720915913462366218",
-      "ts": 1797758206,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "Claude 这野心有点大啊，连编程语言都自己搞上了！",
-      "summary": "你好，我是小 G。 Anthropic 最近开源了一门新的系统编程语言，叫 Rattle。 Claude 这野心有点大啊，连编程语言都自己搞上了。 先给大家看个 15 秒的动图。 挖掉一个方块，放上盏",
-      "url": "https://juejin.cn/post/7720822665620865066",
-      "ts": 1797752523,
-      "source": "掘金·AI热文"
-    },
     {
       "title": "2026俊劫年总：跳槽、买房、养孩子、转全栈",
       "summary": "几件大事：跳槽、买房、孩子2岁、转全栈，等等吧，按照时间线乱写，纯手写，无 AI，放心观看，再期待一下 2027 年",
       "url": "https://juejin.cn/post/7721649524662304831",
       "ts": 1797906167,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "2027 年，AI 将加速十倍",
-      "summary": "Elad Gil 展望 2027 年 AI 的指数级加速，探讨智能体协作、企业变革、科学突破，以及个人与组织面临的机遇与挑战。",
-      "url": "https://juejin.cn/post/7721267154368282664",
-      "ts": 1797821499,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "为什么 AI 写的前端代码，一眼就能看出来？",
-      "summary": "AI生成前端代码的典型特征：滥用useCallback与useMemo、逐行翻译式注释、过度防御并吞掉错误、any与as兜底、重复造轮子、紫色渐变审美、手写加载三件套、缺失异常与并发分支，并建议用规则文件和ESLint约束。",
-      "url": "https://juejin.cn/post/7721676198662340617",
-      "ts": 1797912033,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
-      "summary": "拆解 Claude Code 两大工程升级：SEP-2640 Skills over MCP 三层按需加载与安全隔离，以及 /eval-builder 回放历史 Bug 量化 REVIEW.md。",
-      "url": "https://juejin.cn/post/7720948298132504614",
-      "ts": 1797773972,
       "source": "掘金·AI热文"
     },
     {
@@ -54,6 +19,20 @@
       "source": "掘金·AI热文"
     },
     {
+      "title": "为什么大厂前端出来，在小公司反而干不下去？",
+      "summary": "大厂高级前端阿远入职小公司四个月后离职，因缺乏基建、流程错位、老板重结果轻规范，揭示大厂与小公司能力模型差异，强调先拿结果换信任再推规范。",
+      "url": "https://juejin.cn/post/7722305708806176806",
+      "ts": 1798014125,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "为什么 AI 写的前端代码，一眼就能看出来？",
+      "summary": "AI生成前端代码的典型特征：滥用useCallback与useMemo、逐行翻译式注释、过度防御并吞掉错误、any与as兜底、重复造轮子、紫色渐变审美、手写加载三件套、缺失异常与并发分支，并建议用规则文件和ESLint约束。",
+      "url": "https://juejin.cn/post/7721676198662340617",
+      "ts": 1797912033,
+      "source": "掘金·AI热文"
+    },
+    {
       "title": "Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token",
       "summary": "月之暗面首款 Flash 模型：1M 上下文、原生图片和视频输入、每百万 token 输入 2 元，34 项基准中 Agentic 类反超同档对手，与前沿模型仍有差距。",
       "url": "https://juejin.cn/post/7721649901454000164",
@@ -61,11 +40,25 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "参数",
-      "summary": "模型内部可调节的权重数量，参数越多通常能力越强、越吃资源。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
+      "title": "一个前端工程师的 Java 后端学习之旅",
+      "summary": "一、为什么要学：为了用好 AI 现在大家都在用 AI 辅助开发，我有两个很现实的痛点： 提示词写不到点子上。 AI 能生成后端代码，但前提是你得会\"提需求\"。我如果不懂后端的分层、事务、中间件，就描述",
+      "url": "https://juejin.cn/post/7721590941194567730",
+      "ts": 1797845634,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "🔥🔥Orca 已经把“AI 代理”做成了开源控制台",
+      "summary": "如果你现在还在一个终端窗口里，老老实实等 Claude Code 或 Codex 跑完一个任务，再手动切分支、开下一个——这件事本身已经变成效率瓶颈了。 2026 年的 coding agent 单兵",
+      "url": "https://juejin.cn/post/7721562177899954185",
+      "ts": 1797839401,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？",
+      "summary": "前几篇咱们聊了 Prefill 与 Decode 的分工、KV Cache 的空间换时间，还有 TTFT、ITL 这些度量衡。但说到底，软件写得再花哨，最后全得落在物理芯片上跑...",
+      "url": "https://juejin.cn/post/7721301601008992266",
+      "ts": 1797829783,
+      "source": "掘金·AI热文"
     },
     {
       "title": "幻觉",
@@ -108,16 +101,16 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "强化学习",
+      "summary": "让模型通过试错和奖励学习决策，常用于训练对齐。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
-    {
-      "title": "Flutter 官方要把 Android 和 iOS 也做成可插拔平台了，这对鸿蒙意味着什么？",
-      "summary": "Flutter 现在适配鸿蒙有个挺别扭的地方，为了让业务只维护一份代码，底下先得有人维护两套 Flutter。 平时写业务可能还没什么感觉，一到升级的时候就很明显了，比如官方刚好修了一个你等了很久的",
-      "url": "https://juejin.cn/post/7721175831317970995",
-      "ts": 1797815156,
-      "source": "掘金·技术热文"
-    },
     {
       "title": "设计师发来的 5MB 大图，前端 30 秒压到 159KB",
       "summary": "5.29MB 设计稿切图怎么 30 秒救活？无头 Chrome 全矩阵实测：canvas 转 WebP q0.7 压到 159KB（34 倍、MAE 1.97），附质量拐点曲线、缩放对照、PNG 重编码反涨 60%、AVIF 静默回退实测，",
@@ -140,78 +133,85 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？",
-      "summary": "前几篇咱们聊了 Prefill 与 Decode 的分工、KV Cache 的空间换时间，还有 TTFT、ITL 这些度量衡。但说到底，软件写得再花哨，最后全得落在物理芯片上跑...",
-      "url": "https://juejin.cn/post/7721301601008992266",
-      "ts": 1797829783,
+      "title": "Rust 又出了一个跨平台 GUI 框架，基于 Skia",
+      "summary": "OpenAppUI 是面向通用桌面的 Rust UI 框架，应用写一次，即可分别构建 macOS、Windows 和 Linux 的原生版本。",
+      "url": "https://juejin.cn/post/7721650140255813683",
+      "ts": 1797901140,
       "source": "掘金·技术热文"
     },
     {
-      "title": "一个前端工程师的 Java 后端学习之旅",
-      "summary": "一、为什么要学：为了用好 AI 现在大家都在用 AI 辅助开发，我有两个很现实的痛点： 提示词写不到点子上。 AI 能生成后端代码，但前提是你得会\"提需求\"。我如果不懂后端的分层、事务、中间件，就描述",
-      "url": "https://juejin.cn/post/7721590941194567730",
-      "ts": 1797845634,
+      "title": "2026 年 12 月最新 Skill 推荐：15 个高星 Skills + 6 个实测 MCP，编程办公一步到位",
+      "summary": "今年 3 月，我写过一篇《别再裸用 Claude Code 了！32 个亲测 Skills + 8 个 MCP》，在稀土掘金跑到了近 10 万阅读。 转眼过去 9 个月，AI 编程工具的玩法已经换了",
+      "url": "https://juejin.cn/post/7721960987288944666",
+      "ts": 1797921747,
       "source": "掘金·技术热文"
     },
     {
-      "title": "🔥🔥Orca 已经把“AI 代理”做成了开源控制台",
-      "summary": "如果你现在还在一个终端窗口里，老老实实等 Claude Code 或 Codex 跑完一个任务，再手动切分支、开下一个——这件事本身已经变成效率瓶颈了。 2026 年的 coding agent 单兵",
-      "url": "https://juejin.cn/post/7721562177899954185",
-      "ts": 1797839401,
-      "source": "掘金·技术热文"
+      "title": "中信建投看好机器人产业趋势",
+      "summary": "热度 1400800",
+      "url": "https://www.toutiao.com/trending/7722651946734682650/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722651946734682650%22%2C%22hot_board_impr_id%22%3A%222026122411345409C9B2B039DB1F60B4F4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E4%BF%A1%E5%BB%BA%E6%8A%95%E7%9C%8B%E5%A5%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%22%7D&rank=&style_id=40132&topic_id=7722651946734682650",
+      "ts": 1798083294,
+      "source": "今日热榜"
     },
     {
-      "title": "Android CLI 又更新了！40+ skills、77% 提速、自操作UI",
-      "summary": "前言 近日，Google 的 agent-first 命令行工具Android CLI 又进行了大更新： Agent 看UI：语义化操作 UI 官方 Agent 插件：Antigravity / Cl",
-      "url": "https://juejin.cn/post/7721150596523425802",
-      "ts": 1797818725,
-      "source": "掘金·技术热文"
+      "title": "华盛顿对华芯片态度为何“变脸”",
+      "summary": "热度 938984",
+      "url": "https://www.toutiao.com/trending/7722248882814992946/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722248882814992946%22%2C%22hot_board_impr_id%22%3A%222026122411345409C9B2B039DB1F60B4F4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E6%80%81%E5%BA%A6%E4%B8%BA%E4%BD%95%E2%80%9C%E5%8F%98%E8%84%B8%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7722248882814992946",
+      "ts": 1798083294,
+      "source": "今日热榜"
     },
     {
-      "title": "HTTP 状态码",
-      "summary": "2xx 成功、3xx 重定向、4xx 客户端错误、5xx 服务端错误。",
+      "title": "日本为何反对美国加码限制芯片",
+      "summary": "热度 695617",
+      "url": "https://www.toutiao.com/trending/7722677283915304491/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722677283915304491%22%2C%22hot_board_impr_id%22%3A%222026122411345409C9B2B039DB1F60B4F4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E4%B8%BA%E4%BD%95%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%9B%BD%E5%8A%A0%E7%A0%81%E9%99%90%E5%88%B6%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7722677283915304491",
+      "ts": 1798083294,
+      "source": "今日热榜"
+    },
+    {
+      "title": "Redis 持久化",
+      "summary": "RDB 快照适合备份恢复快；AOF 日志更安全，记录每次写操作。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "HTTP/2 与 HTTP/3",
-      "summary": "H2 多路复用解决队头阻塞；H3 基于 QUIC，进一步降低延迟。",
+      "title": "数据库索引",
+      "summary": "用 B+ 树等结构加速查询，代价是写变慢与额外空间，建多了反而拖累性能。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "进程与线程",
-      "summary": "进程是资源分配单位，线程是 CPU 调度单位，线程共享进程内存。",
+      "title": "事务 ACID",
+      "summary": "原子性、一致性、隔离性、持久性，是可靠事务的四个基本保证。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "线程安全",
-      "summary": "多线程并发访问共享数据仍保证结果正确，常用锁、原子类、无锁结构实现。",
+      "title": "事务隔离级别",
+      "summary": "读未提交、读已提交、可重复读、串行化，逐级增强、并发逐级下降。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "死锁四条件",
-      "summary": "互斥、占有且等待、不可抢占、循环等待，破坏任一条件即可避免死锁。",
+      "title": "MVCC",
+      "summary": "多版本并发控制，用版本链实现读写互不阻塞，是 InnoDB 的核心机制。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "虚拟内存",
-      "summary": "给进程提供连续虚拟地址空间，通过页表映射到物理内存，支持隔离。",
+      "title": "SQL 慢查询优化",
+      "summary": "先看执行计划，再补索引、改写语句、拆分大表、加缓存。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "缓存穿透/击穿/雪崩",
-      "summary": "查不到的 key 直击数据库 / 热点 key 失效瞬间压垮 / 大批 key 同时失效。",
+      "title": "消息队列",
+      "summary": "解耦生产与消费，用于削峰填谷、异步处理和保证最终一致性。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
