@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-24 11:34:54",
-  "updateTs": 1798083294,
+  "updateTime": "2026-12-24 11:43:36",
+  "updateTs": 1798083816,
   "date": "2026-12-24",
   "total": 30,
   "ai_news": [
@@ -54,10 +54,10 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？",
-      "summary": "前几篇咱们聊了 Prefill 与 Decode 的分工、KV Cache 的空间换时间，还有 TTFT、ITL 这些度量衡。但说到底，软件写得再花哨，最后全得落在物理芯片上跑...",
-      "url": "https://juejin.cn/post/7721301601008992266",
-      "ts": 1797829783,
+      "title": "GPT-Ada 再次论证了大睡理论的合理性",
+      "summary": "GPT-6.3 才发布 10 天，OpenAI 又公布了 GPT-Ada。70 个 Agent 两天写出一个 JS 引擎，Higgsfield 用 45 小时做了款游戏。可惜我们暂时用不上，接着睡吧。",
+      "url": "https://juejin.cn/post/7722023331121135656",
+      "ts": 1797961274,
       "source": "掘金·AI热文"
     },
     {
@@ -126,6 +126,13 @@
       "source": "掘金·技术热文"
     },
     {
+      "title": "浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？",
+      "summary": "前几篇咱们聊了 Prefill 与 Decode 的分工、KV Cache 的空间换时间，还有 TTFT、ITL 这些度量衡。但说到底，软件写得再花哨，最后全得落在物理芯片上跑...",
+      "url": "https://juejin.cn/post/7721301601008992266",
+      "ts": 1797829783,
+      "source": "掘金·技术热文"
+    },
+    {
       "title": "Codex、Claude Code、DSH 省 Token 神器火了！暴涨至 4.3 万 Star。",
       "summary": "你好，我是小 G。我发现身边不少朋友在使用 AI 编程的时候，除了关心模型写代码的能力，还挺关心使用成本的。 尤其是关注我的不少学生朋友，每个月拿出几百块钱订阅 AI 编程工具，确实是一笔不小的开销，",
       "url": "https://juejin.cn/post/7721546107588050963",
@@ -147,24 +154,17 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "中信建投看好机器人产业趋势",
-      "summary": "热度 1400800",
-      "url": "https://www.toutiao.com/trending/7722651946734682650/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722651946734682650%22%2C%22hot_board_impr_id%22%3A%222026122411345409C9B2B039DB1F60B4F4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E4%BF%A1%E5%BB%BA%E6%8A%95%E7%9C%8B%E5%A5%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%22%7D&rank=&style_id=40132&topic_id=7722651946734682650",
-      "ts": 1798083294,
-      "source": "今日热榜"
+      "title": "看短剧，取消烦人的广告！用 GKD 把红果短剧广告自动跳过",
+      "summary": "最近红果短剧的的广告着实有点多，原来看一整季才出一两个广告，现在每隔一两集就一个广告，真的很烦人，要么忍受要么充值才能去广告。 之前用过类似李跳跳的软件，但是后来不能用了。",
+      "url": "https://juejin.cn/post/7722028853812314162",
+      "ts": 1797989316,
+      "source": "掘金·技术热文"
     },
     {
-      "title": "华盛顿对华芯片态度为何“变脸”",
-      "summary": "热度 938984",
-      "url": "https://www.toutiao.com/trending/7722248882814992946/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722248882814992946%22%2C%22hot_board_impr_id%22%3A%222026122411345409C9B2B039DB1F60B4F4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E6%80%81%E5%BA%A6%E4%B8%BA%E4%BD%95%E2%80%9C%E5%8F%98%E8%84%B8%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7722248882814992946",
-      "ts": 1798083294,
-      "source": "今日热榜"
-    },
-    {
-      "title": "日本为何反对美国加码限制芯片",
-      "summary": "热度 695617",
-      "url": "https://www.toutiao.com/trending/7722677283915304491/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722677283915304491%22%2C%22hot_board_impr_id%22%3A%222026122411345409C9B2B039DB1F60B4F4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E4%B8%BA%E4%BD%95%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%9B%BD%E5%8A%A0%E7%A0%81%E9%99%90%E5%88%B6%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7722677283915304491",
-      "ts": 1798083294,
+      "title": "英伟达审计师普华永道被质疑利益冲突",
+      "summary": "热度 1726438",
+      "url": "https://www.toutiao.com/trending/7722673615514111538/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722673615514111538%22%2C%22hot_board_impr_id%22%3A%222026122411433511EAA83246C1256F3122%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%AE%A1%E8%AE%A1%E5%B8%88%E6%99%AE%E5%8D%8E%E6%B0%B8%E9%81%93%E8%A2%AB%E8%B4%A8%E7%96%91%E5%88%A9%E7%9B%8A%E5%86%B2%E7%AA%81%22%7D&rank=&style_id=40132&topic_id=7722673615514111538",
+      "ts": 1798083816,
       "source": "今日热榜"
     },
     {
