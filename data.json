@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-25 11:17:43",
-  "updateTs": 1798168663,
+  "updateTime": "2026-12-25 11:24:35",
+  "updateTs": 1798169075,
   "date": "2026-12-25",
   "total": 30,
   "ai_news": [
@@ -133,17 +133,17 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "为什么越来越多人用 OpenIDEA？",
-      "summary": "OpenIDEA 这个项目，很早之前我就在群里分享过了。确实没想到这么受欢迎，GitHub 上都 1.65 万 Star 了。 IDEA 可能也没想到，想干死自己的，除了 AI，还有个开源轻量版的自己",
-      "url": "https://juejin.cn/post/7722299701261729846",
-      "ts": 1798009848,
-      "source": "掘金·技术热文"
-    },
-    {
       "title": "2026 年度大事件复盘",
       "summary": "有些事情发生好像过去了很久，当他确实是在今年发生的。 22 件大事核实全表 # 图中日期 事件 核实结论 一句话 1 1 月 OpenClaw 诞生 ✅ 属实 开源个人 AI 助手，自建后连接聊天应用",
       "url": "https://juejin.cn/post/7722381974254452787",
       "ts": 1798043780,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "为什么越来越多人用 OpenIDEA？",
+      "summary": "OpenIDEA 这个项目，很早之前我就在群里分享过了。确实没想到这么受欢迎，GitHub 上都 1.65 万 Star 了。 IDEA 可能也没想到，想干死自己的，除了 AI，还有个开源轻量版的自己",
+      "url": "https://juejin.cn/post/7722299701261729846",
+      "ts": 1798009848,
       "source": "掘金·技术热文"
     },
     {
@@ -155,16 +155,16 @@
     },
     {
       "title": "中国芯片设备进口创历史新高",
-      "summary": "热度 5601556",
-      "url": "https://www.toutiao.com/trending/7722921615646147082/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722921615646147082%22%2C%22hot_board_impr_id%22%3A%222026122511174372B32C335511FD6590E7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E8%AE%BE%E5%A4%87%E8%BF%9B%E5%8F%A3%E5%88%9B%E5%8E%86%E5%8F%B2%E6%96%B0%E9%AB%98%22%7D&rank=&style_id=40132&topic_id=7722921615646147082",
-      "ts": 1798168663,
+      "summary": "热度 5612900",
+      "url": "https://www.toutiao.com/trending/7722921615646147082/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722921615646147082%22%2C%22hot_board_impr_id%22%3A%22202612251124340F14D2BDF5409D32EB13%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E8%AE%BE%E5%A4%87%E8%BF%9B%E5%8F%A3%E5%88%9B%E5%8E%86%E5%8F%B2%E6%96%B0%E9%AB%98%22%7D&rank=&style_id=40132&topic_id=7722921615646147082",
+      "ts": 1798169075,
       "source": "今日热榜"
     },
     {
       "title": "未来半导体市场持续激增会带来什么",
-      "summary": "热度 561605",
-      "url": "https://www.toutiao.com/trending/7723048698288226854/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723048698288226854%22%2C%22hot_board_impr_id%22%3A%222026122511174372B32C335511FD6590E7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%AA%E6%9D%A5%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%B8%82%E5%9C%BA%E6%8C%81%E7%BB%AD%E6%BF%80%E5%A2%9E%E4%BC%9A%E5%B8%A6%E6%9D%A5%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7723048698288226854",
-      "ts": 1798168663,
+      "summary": "热度 279449",
+      "url": "https://www.toutiao.com/trending/7723048698288226854/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723048698288226854%22%2C%22hot_board_impr_id%22%3A%22202612251124340F14D2BDF5409D32EB13%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%AA%E6%9D%A5%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%B8%82%E5%9C%BA%E6%8C%81%E7%BB%AD%E6%BF%80%E5%A2%9E%E4%BC%9A%E5%B8%A6%E6%9D%A5%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7723048698288226854",
+      "ts": 1798169075,
       "source": "今日热榜"
     },
     {
