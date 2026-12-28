@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-28 11:05:38",
-  "updateTs": 1798427138,
+  "updateTime": "2026-12-28 11:21:58",
+  "updateTs": 1798428118,
   "date": "2026-12-28",
   "total": 30,
   "ai_news": [
@@ -19,13 +19,6 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "用过 Superpowers 之后，又被 Matt Pocock 的 Skills 惊艳到了！",
-      "summary": "做 AI 面试平台，代码还没开始改，我先被 AI 面试了一轮。结合 4 个开发案例，聊聊怎么用 Matt Pocock 的 Skills 理清需求、查文档、排查 Bug 和审代码。",
-      "url": "https://juejin.cn/post/7723047890096472114",
-      "ts": 1798182081,
-      "source": "掘金·AI热文"
-    },
-    {
       "title": "AI 写前端快是快，但总让人想摔鼠标：15 条交互工程规范直接喂给它",
       "summary": "本文针对AI生成前端“能跑但不好用”的痛点，用幽默风格与正反例对比图解梳理了15条交互设计原则，并将其沉淀为跨框架、跨工具的通用AI Skill与验收清单，帮助开发者高效保证前端交互质量。",
       "url": "https://juejin.cn/post/7723487755476549672",
@@ -33,10 +26,10 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "我把土豆姐的 pstack 拆开读了一遍，做成了一个中文学习站",
-      "summary": "pstack 是土豆姐放在 Cursor 官方插件仓库里的 Agent skill 合集。我把入口、剧本、原则和工具 skill 逐篇拆开翻译，做成中英对照的学习站。这篇讲其中最值得学的设计。",
-      "url": "https://juejin.cn/post/7722777070082785295",
-      "ts": 1798171710,
+      "title": "用过 Superpowers 之后，又被 Matt Pocock 的 Skills 惊艳到了！",
+      "summary": "做 AI 面试平台，代码还没开始改，我先被 AI 面试了一轮。结合 4 个开发案例，聊聊怎么用 Matt Pocock 的 Skills 理清需求、查文档、排查 Bug 和审代码。",
+      "url": "https://juejin.cn/post/7723047890096472114",
+      "ts": 1798182081,
       "source": "掘金·AI热文"
     },
     {
@@ -44,6 +37,13 @@
       "summary": "梳理 AI 写底层 GPU/NPU 算子时常见的 20 类作弊与评测失真（含 4 处华为 CANN 真实上游案例），分享子进程隔离沙箱、256-bit HMAC 验签与诚实安全边界实践。",
       "url": "https://juejin.cn/post/7722848380545531923",
       "ts": 1798187527,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "我把土豆姐的 pstack 拆开读了一遍，做成了一个中文学习站",
+      "summary": "pstack 是土豆姐放在 Cursor 官方插件仓库里的 Agent skill 合集。我把入口、剧本、原则和工具 skill 逐篇拆开翻译，做成中英对照的学习站。这篇讲其中最值得学的设计。",
+      "url": "https://juejin.cn/post/7722777070082785295",
+      "ts": 1798171710,
       "source": "掘金·AI热文"
     },
     {
@@ -148,23 +148,23 @@
     },
     {
       "title": "特朗普拒签芯片管制法案",
-      "summary": "热度 12334257",
-      "url": "https://www.toutiao.com/trending/7722695119199145513/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722695119199145513%22%2C%22hot_board_impr_id%22%3A%2220261228110537FB4473F3C376C597E56E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%22%7D&rank=&style_id=40132&topic_id=7722695119199145513",
-      "ts": 1798427138,
+      "summary": "热度 12494005",
+      "url": "https://www.toutiao.com/trending/7722695119199145513/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722695119199145513%22%2C%22hot_board_impr_id%22%3A%2220261228112157759590EE3033774E36BF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%22%7D&rank=&style_id=40132&topic_id=7722695119199145513",
+      "ts": 1798428118,
       "source": "今日热榜"
     },
     {
       "title": "特朗普披露拒签芯片管制法案原因",
-      "summary": "热度 5014735",
-      "url": "https://www.toutiao.com/trending/7724134869273415204/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724134869273415204%22%2C%22hot_board_impr_id%22%3A%2220261228110537FB4473F3C376C597E56E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%AB%E9%9C%B2%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%8E%9F%E5%9B%A0%22%7D&rank=&style_id=40132&topic_id=7724134869273415204",
-      "ts": 1798427138,
+      "summary": "热度 9255786",
+      "url": "https://www.toutiao.com/trending/7724134869273415204/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724134869273415204%22%2C%22hot_board_impr_id%22%3A%2220261228112157759590EE3033774E36BF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%AB%E9%9C%B2%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%8E%9F%E5%9B%A0%22%7D&rank=&style_id=40132&topic_id=7724134869273415204",
+      "ts": 1798428118,
       "source": "今日热榜"
     },
     {
-      "title": "荷兰为何反对美升级对华芯片禁令",
-      "summary": "热度 2253265",
-      "url": "https://www.toutiao.com/trending/7724002779798179355/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724002779798179355%22%2C%22hot_board_impr_id%22%3A%2220261228110537FB4473F3C376C597E56E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8D%B7%E5%85%B0%E4%B8%BA%E4%BD%95%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%8D%87%E7%BA%A7%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E7%A6%81%E4%BB%A4%22%7D&rank=&style_id=40132&topic_id=7724002779798179355",
-      "ts": 1798427138,
+      "title": "评论员：美国芯片铁幕困住的是自己",
+      "summary": "热度 2787789",
+      "url": "https://www.toutiao.com/trending/7724184917952695844/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724184917952695844%22%2C%22hot_board_impr_id%22%3A%2220261228112157759590EE3033774E36BF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E9%93%81%E5%B9%95%E5%9B%B0%E4%BD%8F%E7%9A%84%E6%98%AF%E8%87%AA%E5%B7%B1%22%7D&rank=&style_id=40132&topic_id=7724184917952695844",
+      "ts": 1798428118,
       "source": "今日热榜"
     },
     {
