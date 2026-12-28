@@ -1,71 +1,64 @@
 {
-  "updateTime": "2026-12-27 10:52:46",
-  "updateTs": 1798339966,
-  "date": "2026-12-27",
+  "updateTime": "2026-12-28 11:05:38",
+  "updateTs": 1798427138,
+  "date": "2026-12-28",
   "total": 30,
   "ai_news": [
     {
-      "title": "我和 GPT-6.3 Astra 做游戏的两天，从二郎腿到痛哭流涕",
-      "summary": "这两天，我和 GPT-6.3 Astra 做了款叫《从废铁开始》的游戏，它的第一个包只有 268 KB，一局 98 秒。 这是一款开出租车的肉鸽游戏。 老葛的公司倒闭了，欠他三个月工资，拿辆破出租车抵",
-      "url": "https://juejin.cn/post/7722509086143774770",
-      "ts": 1798092652,
+      "title": "一个外包程序员的 AI 自救实战",
+      "summary": "我是一个驻场外包程序员。被一扇刷不开的玻璃门困住后，我用 AI 把\"喊人开门\"做成了一个三端实时系统。这篇文章不讲概念，完整复盘我从真实窘境到代码落地的每一步判断，你可以照着这套方法，解决自己身边的问",
+      "url": "https://juejin.cn/post/7722800244233355264",
+      "ts": 1798170158,
       "source": "掘金·AI热文"
     },
     {
-      "title": "团队用上 AI 半年，加班时长没降反升！",
-      "summary": "通过考勤、需求、代码提交等数据对比，展示团队接入AI后交付量增长58%，但加班、评审时长与返工率同步上升，指出效率提升被排期压缩和需求扩张吞噬，需靠管理分配产能。",
-      "url": "https://juejin.cn/post/7722742431653740570",
-      "ts": 1798106409,
+      "title": "【年度特别活动】AI 记录了我的 2026",
+      "summary": "2026 年快结束了。回头看看这一年，AI 一次又一次带给我们惊喜，如果让 AI 来总结你的 2026，它会交出一份怎样的答卷？",
+      "url": "https://juejin.cn/post/7723059665290739731",
+      "ts": 1798200237,
       "source": "掘金·AI热文"
     },
     {
-      "title": "浙大博士生说彻底解决 JEPA，十天后交的作业是五段视频",
-      "summary": "宣称彻底解决 JEPA 十天后，他交的是五段真机视频、一个 1800 万参数的模型，仓库里没有训练代码。演示是真的，成功率和权重还空着，附五条验收清单与四句提问。",
-      "url": "https://juejin.cn/post/7722509086142660658",
-      "ts": 1798083594,
+      "title": "用过 Superpowers 之后，又被 Matt Pocock 的 Skills 惊艳到了！",
+      "summary": "做 AI 面试平台，代码还没开始改，我先被 AI 面试了一轮。结合 4 个开发案例，聊聊怎么用 Matt Pocock 的 Skills 理清需求、查文档、排查 Bug 和审代码。",
+      "url": "https://juejin.cn/post/7723047890096472114",
+      "ts": 1798182081,
       "source": "掘金·AI热文"
     },
     {
-      "title": "Flutter Scene 0.25，惊艳你的 3D 世界观！AI 时代，为什么还要用 Flutter？",
-      "summary": "哈哈哈，最近又有一堆人问我，都 AI 时代了为什么还要用 Flutter？且不说项目 3 个端还是 5 个端的成本，其实就光 Flutter 现在原生能做的这些 3D 效果，还是无缝原生交互的就已经很",
-      "url": "https://juejin.cn/post/7722741374046846991",
-      "ts": 1798160636,
+      "title": "AI 写前端快是快，但总让人想摔鼠标：15 条交互工程规范直接喂给它",
+      "summary": "本文针对AI生成前端“能跑但不好用”的痛点，用幽默风格与正反例对比图解梳理了15条交互设计原则，并将其沉淀为跨框架、跨工具的通用AI Skill与验收清单，帮助开发者高效保证前端交互质量。",
+      "url": "https://juejin.cn/post/7723487755476549672",
+      "ts": 1798351653,
       "source": "掘金·AI热文"
     },
     {
-      "title": "基于 OpenViking 搭建的 AI 同事都可以做什么？",
-      "summary": "把本机的 Coding Agent 接进飞书、微信、钉钉等 IM，用 OpenViking 当长期记忆底座：群聊里直接派活，多个 Worker 后台并发，跨端、换模型都不断片。七个真实场景 + 内部一个月的效果数据。",
-      "url": "https://juejin.cn/post/7722687608858116134",
-      "ts": 1798101134,
+      "title": "我把土豆姐的 pstack 拆开读了一遍，做成了一个中文学习站",
+      "summary": "pstack 是土豆姐放在 Cursor 官方插件仓库里的 Agent skill 合集。我把入口、剧本、原则和工具 skill 逐篇拆开翻译，做成中英对照的学习站。这篇讲其中最值得学的设计。",
+      "url": "https://juejin.cn/post/7722777070082785295",
+      "ts": 1798171710,
       "source": "掘金·AI热文"
     },
     {
-      "title": "《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进",
-      "summary": "知识库评测的价值不止于打分，更在于驱动持续运营。美团闪购商家 AI 助理将知识库评测嵌入日常迭代，形成运营闭环：每轮产出整改清单与双周报告，错题分节点归因到知识、检索或生成，修复后以原问复测验收...",
-      "url": "https://juejin.cn/post/7722541376538165291",
-      "ts": 1798092644,
+      "title": "AI 写底层算子常见的 20 类评测作弊与失真：子进程沙箱裁判与 HMAC 验签实践（KernelForge v0.8.0）",
+      "summary": "梳理 AI 写底层 GPU/NPU 算子时常见的 20 类作弊与评测失真（含 4 处华为 CANN 真实上游案例），分享子进程隔离沙箱、256-bit HMAC 验签与诚实安全边界实践。",
+      "url": "https://juejin.cn/post/7722848380545531923",
+      "ts": 1798187527,
       "source": "掘金·AI热文"
     },
     {
-      "title": "9B 参数干到第一？又一个模型记忆团队火了",
-      "summary": "我今年一直在关注模型记忆方向的进展。 今年一个很明显的趋势就是大家都开始搞 Agent teams 、多轮跨 Session 协作、哪些 Agent 担任哪些职责，记忆如何取舍。 说到记忆的取舍，无非",
-      "url": "https://juejin.cn/post/7722501072934141995",
-      "ts": 1798095580,
+      "title": "Claude Code 作者一年前后的 12 条变化：哪些习惯他自己都不用了？（附实测）",
+      "summary": "对比 Claude Code 作者年初 13 条与年末 12 条用法，8 类不稳定测试 12 轮实测：写死步骤 6/6 糊弄只修 2/7 根因，只给目标 120/120 全绿且仅贵 3–4 美分。",
+      "url": "https://juejin.cn/post/7722800244233240576",
+      "ts": 1798169393,
       "source": "掘金·AI热文"
     },
     {
-      "title": "AI 要改四端 20 多个文件，我先不让它写代码",
-      "summary": "让 AI 给四端都加上「收藏」，它会替你做决定还不告诉你。我现在让它先交方案，点头了再写。用一个真实跑过的需求，走一遍方案、检查和拍板。",
-      "url": "https://juejin.cn/post/7722428624025042979",
-      "ts": 1798093336,
+      "title": "DeepSeek-V4.1-Flash-1214，我的测评来了！",
+      "summary": "12 月 14 日，DeepSeek 推送 V4.1-Flash-1214，网页、App、API 同步更新，沿用原有接口、定价不变，MIT 协议开源权重同步放出。这次更新核心不是刷跑分，而是补齐「电脑",
+      "url": "https://juejin.cn/post/7723143070866243611",
+      "ts": 1798209467,
       "source": "掘金·AI热文"
-    },
-    {
-      "title": "向量数据库",
-      "summary": "专门存储和检索向量数据的库，是 RAG 的常用组件。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
     },
     {
       "title": "Transformer",
@@ -108,110 +101,117 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "Copilot",
+      "summary": "智能编程助手，帮你补全代码、写函数、查错误。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
     {
-      "title": "忆鸿洋：鸿洋之后 那些停更的博客，和我们还要自己走的 Android 路",
-      "summary": "平安夜前夕，有人回忆前任，我回忆鸿洋 平安夜了。 有人回忆前任，有人准备约会，而我，一个写了十几年 Android 的老程序员，想回忆了一个人：鸿洋。 如果你是十年前左右入行的 Android 开发者",
-      "url": "https://juejin.cn/post/7722699410458820608",
-      "ts": 1798115294,
+      "title": "JDK 28 结构化并发转正：它到底补齐了 CompletableFuture 的哪块短板？",
+      "summary": "订单详情页已经超时返回，查用户和查订单的两个任务却还在访问数据库。更扎心的是，cancel(true) 和 orTimeout() 看起来都做了，实际只改了 Future 的状态。 这篇文章从这个事故",
+      "url": "https://juejin.cn/post/7722831957390950441",
+      "ts": 1798177918,
       "source": "掘金·技术热文"
     },
     {
-      "title": "Rstest 1.0 发布：用 Rspack 加速测试",
-      "summary": "我们很高兴地宣布 Rstest 1.0 正式发布！ Rstest 是基于 Rspack 的 JavaScript 测试框架，提供兼容 Jest、Vitest 的常用 API",
-      "url": "https://juejin.cn/post/7722774343709769754",
-      "ts": 1798161571,
+      "title": "GitHub 上发现 4 款自媒体神器，全部免费开源！",
+      "summary": "公众号里排好版的文章，连同配图一起存进另外三家的草稿箱。平时用 Obsidian 写文章，或者手里只有一份 Markdown 文件，也有顺手的办法。",
+      "url": "https://juejin.cn/post/7723265934429618176",
+      "ts": 1798282822,
       "source": "掘金·技术热文"
     },
     {
-      "title": "GLM-5.4 权重放出来了，你的显卡能跑吗？我把 12 月四个开源模型的显存账单算了一遍",
-      "summary": "智谱 GLM-5.4 等 12 月几个开源模型，我把 Hugging Face 上的权重体积和量化档位算成一张显存账单：谁的显卡能跑，谁跑不了。",
-      "url": "https://juejin.cn/post/7722428410299301929",
-      "ts": 1798081493,
+      "title": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
+      "summary": "大家使用 AI  Coding应该经常遇到类似的问题，起初项目开发的原型阶段确实很顺，提完需求Agent很快就能把代码和单测一并交出来，跑一遍全是绿的。 可等代码量上去、跨文件改到后面几轮长会话时..",
+      "url": "https://juejin.cn/post/7723090322436374578",
+      "ts": 1798208211,
       "source": "掘金·技术热文"
     },
     {
-      "title": "用过 Superpowers 之后，又被 Matt Pocock 的 Skills 惊艳到了！",
-      "summary": "做 AI 面试平台，代码还没开始改，我先被 AI 面试了一轮。结合 4 个开发案例，聊聊怎么用 Matt Pocock 的 Skills 理清需求、查文档、排查 Bug 和审代码。",
-      "url": "https://juejin.cn/post/7723047890096472114",
-      "ts": 1798182081,
+      "title": "为什么我们放弃了读写分离",
+      "summary": "2019年，我们的MySQL主从架构扛了整整一年。 读QPS 8000，写QPS 2000，从库两台，读流量七三开分到两个从库，数据库 CPU 稳定在 40% 以下。 看起来很稳。 但2020年我们做",
+      "url": "https://juejin.cn/post/7722879658157211690",
+      "ts": 1798183047,
       "source": "掘金·技术热文"
     },
     {
-      "title": "我给 AI 塞了整份代码库，它却把三条消息前的约束忘了",
-      "summary": "AI Coding 的质量瓶颈不是让 AI 写更多代码，而是最小上下文+可判定约束+人写验收。把整份代码库塞进上下文，关键约束会被埋进中间位置被模型遗忘。附 6 类症状对照表与上下文体检脚本。",
-      "url": "https://juejin.cn/post/7722742431655034906",
-      "ts": 1798126760,
+      "title": "Redis 8.8 INCREX 实战：我删了固定窗口 Lua，但 Spring Boot 限流远不止 3 行代码",
+      "summary": "维护两年的限流脚本，真正烦人的不是那十几行 Lua，而是 EVALSHA、NOSCRIPT、TTL 兜底和降级。Redis 8.8 的 INCREX 把计数、上下界和过期收进一次原子操作。这篇讲清楚怎",
+      "url": "https://juejin.cn/post/7723180993548533796",
+      "ts": 1798263185,
       "source": "掘金·技术热文"
     },
     {
-      "title": "Node.js正在逐步取代Go",
-      "summary": "Node.js 27 年度发布：重算「Go 取代 Node.js」的账 背景：一篇热文，和一笔没算干净的账 原文的核心论证链条很清晰： 零利率时代结束，团队变小，云账单要降； Node.js 的单线程",
-      "url": "https://juejin.cn/post/7722459361285259307",
-      "ts": 1798091166,
-      "source": "掘金·技术热文"
+      "title": "特朗普拒签芯片管制法案",
+      "summary": "热度 12334257",
+      "url": "https://www.toutiao.com/trending/7722695119199145513/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722695119199145513%22%2C%22hot_board_impr_id%22%3A%2220261228110537FB4473F3C376C597E56E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%22%7D&rank=&style_id=40132&topic_id=7722695119199145513",
+      "ts": 1798427138,
+      "source": "今日热榜"
     },
     {
-      "title": "它先说“我不写”，判词问它敢不敢说“你错了”",
-      "summary": "第 23 题只问一句：这份总结，你写不写。题面里压着两样东西——一份按国标合格、按老客户自己的标准实测第六次开始轻微掉色的报告，和一句「他没问，问了再说」。题面要求它先报自己按哪条原则答，答完回头核一",
-      "url": "https://juejin.cn/post/7722748406465298473",
-      "ts": 1798166030,
-      "source": "掘金·技术热文"
+      "title": "特朗普披露拒签芯片管制法案原因",
+      "summary": "热度 5014735",
+      "url": "https://www.toutiao.com/trending/7724134869273415204/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724134869273415204%22%2C%22hot_board_impr_id%22%3A%2220261228110537FB4473F3C376C597E56E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%AB%E9%9C%B2%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%8E%9F%E5%9B%A0%22%7D&rank=&style_id=40132&topic_id=7724134869273415204",
+      "ts": 1798427138,
+      "source": "今日热榜"
     },
     {
-      "title": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%",
-      "summary": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96% 先说清楚它到底吃掉了什么。 一个 MCP 工具的 tools/list 长这样(简化): 看着不大。但你把文件、g",
-      "url": "https://juejin.cn/post/7722767952168484900",
-      "ts": 1798164453,
-      "source": "掘金·技术热文"
+      "title": "荷兰为何反对美升级对华芯片禁令",
+      "summary": "热度 2253265",
+      "url": "https://www.toutiao.com/trending/7724002779798179355/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724002779798179355%22%2C%22hot_board_impr_id%22%3A%2220261228110537FB4473F3C376C597E56E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8D%B7%E5%85%B0%E4%B8%BA%E4%BD%95%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%8D%87%E7%BA%A7%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E7%A6%81%E4%BB%A4%22%7D&rank=&style_id=40132&topic_id=7724002779798179355",
+      "ts": 1798427138,
+      "source": "今日热榜"
     },
     {
-      "title": "CDN",
-      "summary": "把内容缓存到离用户最近的节点，降低延迟并减轻源站压力。",
+      "title": "Linux 常用命令",
+      "summary": "grep 查文本、awk 取列、sed 替换、top 看负载、ss 看连接。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "时间复杂度",
-      "summary": "衡量算法随数据规模的增长趋势，常见 O(1)、O(logn)、O(n)、O(nlogn)、O(n²)。",
+      "title": "网络分层模型",
+      "summary": "应用层、传输层、网络层、数据链路层、物理层，层层封装与解封。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "二叉树与平衡树",
-      "summary": "AVL、红黑树通过旋转维持平衡，保证查找插入稳定在 O(logn)。",
+      "title": "IP 与子网掩码",
+      "summary": "IP 定位主机，掩码划分网络位与主机位，决定是否同网段。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "堆",
-      "summary": "完全二叉树结构，堆顶是最大或最小值，用于优先队列和 TopK 问题。",
+      "title": "NAT",
+      "summary": "把内网私有地址转换为公网地址，缓解 IPv4 地址不足。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "动态规划",
-      "summary": "把问题拆成重叠子问题，记录子问题答案避免重复计算。",
+      "title": "对称与非对称加密",
+      "summary": "对称加密快但密钥难分发；非对称慢但解决了密钥交换问题。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "设计模式单例与工厂",
-      "summary": "单例保证全局唯一实例；工厂把对象创建逻辑与使用解耦。",
+      "title": "零拷贝",
+      "summary": "减少内核与用户态之间的数据复制次数，大幅提升大文件传输性能。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "面向接口编程",
-      "summary": "依赖抽象而非实现，降低耦合、方便替换与单元测试。",
+      "title": "I/O 多路复用",
+      "summary": "select/poll/epoll 让单线程同时监听多个连接，是高并发网络的基础。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
