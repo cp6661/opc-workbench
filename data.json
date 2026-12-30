@@ -1,7 +1,7 @@
 {
-  "updateTime": "2026-12-29 12:58:51",
-  "updateTs": 1798520331,
-  "date": "2026-12-29",
+  "updateTime": "2026-12-30 11:38:14",
+  "updateTs": 1798601894,
+  "date": "2026-12-30",
   "total": 30,
   "ai_news": [
     {
@@ -12,17 +12,10 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "耗时一年，我的AI编程实战指南开源了！",
-      "summary": "这一年，我把用 Claude Code、Codex 和 DeepSeek Harness 做项目的经验整理成了一份 AI 编程实战指南。网站上可以查命令、找提示词，也能跟着真实项目动手练。",
-      "url": "https://juejin.cn/post/7724174976529809448",
-      "ts": 1798445279,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "AI 写的代码，怎么证明它写对了",
-      "summary": "AI 写代码又臭又长还不知道对不对？Spec Coding 落地中，用分级 AGENTS.md + 架构门禁管规范，用场景编号 + Shadow 网关 + 场景门禁做证据对账，让 AI 代码可验证。",
-      "url": "https://juejin.cn/post/7723619048782020650",
-      "ts": 1798423727,
+      "title": "一句想法上线一个全栈网页：我用 AI + EdgeOne Makers 搓了「租房照妖镜」",
+      "summary": "我想做一个签约前把租房合同贴进去，能立刻标出坑、算出真实月支出、还能脱敏发微信群让家人朋友投票的网页，并且一把直接上线。",
+      "url": "https://juejin.cn/post/7724231147341430822",
+      "ts": 1798466830,
       "source": "掘金·AI热文"
     },
     {
@@ -33,10 +26,24 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "AI 都结婚生娃了，怎么你还是单身？",
-      "summary": "OpenAI 一名员工找来 17 个 AI Agent 优化芯片软件，第二天就收到了它们的婚礼请柬。这群 Agent 写诗、作曲、谈恋爱，还用自己写的诗训练了个「女儿」。所以，读到这里的你，脱单了吗？",
-      "url": "https://juejin.cn/post/7723180993548812324",
-      "ts": 1798270980,
+      "title": "AI 写的代码，怎么证明它写对了",
+      "summary": "AI 写代码又臭又长还不知道对不对？Spec Coding 落地中，用分级 AGENTS.md + 架构门禁管规范，用场景编号 + Shadow 网关 + 场景门禁做证据对账，让 AI 代码可验证。",
+      "url": "https://juejin.cn/post/7723619048782020650",
+      "ts": 1798423727,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "耗时一年，我的AI编程实战指南开源了！",
+      "summary": "这一年，我把用 Claude Code、Codex 和 DeepSeek Harness 做项目的经验整理成了一份 AI 编程实战指南。网站上可以查命令、找提示词，也能跟着真实项目动手练。",
+      "url": "https://juejin.cn/post/7724174976529809448",
+      "ts": 1798445279,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "OpenAI 宣布可以用手机开发iOS App，不用 Xcode还支持实时交互预览",
+      "summary": "不需要 macOS 支持，OpenAI 宣布 Codex Cloud 支持 iOS App 的开发和实时交互预览， 这里 Codex Cloud 用的还是 Linux，然后 OpenAI 自己实现了一",
+      "url": "https://juejin.cn/post/7724237695069683763",
+      "ts": 1798506183,
       "source": "掘金·AI热文"
     },
     {
@@ -47,25 +54,11 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "AI 说“测试通过”，我凭什么信？前端 Harness 的工程实践",
-      "summary": "我们在使用 AI Coding 完成需求开发时，可能会遇到下面这些问题： Agent 改完代码、跑完检查，说可以验收了，但打开页面一看，页面空白还报错。 类似的坑不止一个：验证跑了但跑的是旧代码...",
-      "url": "https://juejin.cn/post/7724144925864247350",
-      "ts": 1798439156,
+      "title": "我用 AI 写了个微信小游戏，做了 66 关，已经上架了",
+      "summary": "一个人能做吗？能。我用 AI 写的《翻滚方块小岛》，现在已经在微信小游戏免费上架了。 要说难度，倒是有件事挺能说明问题。游戏做到 66 关的时候，我还在改一个「×」。 我想关掉选关面板，手指一点，差点",
+      "url": "https://juejin.cn/post/7724533532148727851",
+      "ts": 1798532533,
       "source": "掘金·AI热文"
-    },
-    {
-      "title": "Redis 高并发 + AI Harness工程系列，终章完结！（10 大坑清单、Skill、脚本都分享）",
-      "summary": "把团队踩过的所有使用的Redis坑，做成一套 Redis Harness（工程护栏），包括分级红线 + 强制审查工作流 + 确定性静态门禁脚本 + Hook 自动拦截 + ADR 决策留痕",
-      "url": "https://juejin.cn/post/7723581620900610099",
-      "ts": 1798362619,
-      "source": "掘金·AI热文"
-    },
-    {
-      "title": "注意力机制",
-      "summary": "让模型在处理时聚焦重要部分，是 Transformer 的核心。",
-      "url": "",
-      "source": "AI 基础",
-      "ts": 0
     },
     {
       "title": "强化学习",
@@ -108,21 +101,28 @@
       "url": "",
       "source": "AI 基础",
       "ts": 0
+    },
+    {
+      "title": "RAG 检索增强生成",
+      "summary": "先从知识库检索相关片段再交给模型作答，能显著降低幻觉、支持私域知识。",
+      "url": "",
+      "source": "AI 基础",
+      "ts": 0
     }
   ],
   "tech_news": [
     {
-      "title": "GitHub 上发现 4 款自媒体神器，全部免费开源！",
-      "summary": "公众号里排好版的文章，连同配图一起存进另外三家的草稿箱。平时用 Obsidian 写文章，或者手里只有一份 Markdown 文件，也有顺手的办法。",
-      "url": "https://juejin.cn/post/7723265934429618176",
-      "ts": 1798282822,
+      "title": "大厂裸辞一整年：背着深圳房贷，我一行代码没写过",
+      "summary": "离开腾讯和字节全职创业一整年：背着深圳房贷一行代码没亲手写过，踩过一天 227 万垃圾数据攻击与封号四个月拉锯，烧掉 1.7 万 Token 治好完美主义，搬到杭州找回早读两小时与 19.8% 体脂。",
+      "url": "https://juejin.cn/post/7724231147341643814",
+      "ts": 1798468410,
       "source": "掘金·技术热文"
     },
     {
-      "title": "这 10 个新出炉的 GitHub 开源项目，一个比一个有意思。。。",
-      "summary": "01 4 个 Skydive 的开源平替 前两天我写 Skydive 的时候，就说过这么一句话。 看到这个东西，想都不用想，24 小时之内，GitHub 上肯定有人搞个开源版出来。 结果今天看了一下",
-      "url": "https://juejin.cn/post/7724151885204733967",
-      "ts": 1798440750,
+      "title": "一个9年程序员的2026年终总结",
+      "summary": "老实说，今年真的过的很快。 有种说法是，年龄越大感觉时间越快。 虽然今年也跟往年没有什么两样，但是平淡的琐事总能隐约的牵动着我的思绪。 思绪如同羊屎蛋一样，洒落在地上。 我大概想了想，我在意的事情不多",
+      "url": "https://juejin.cn/post/7724237695069519923",
+      "ts": 1798504822,
       "source": "掘金·技术热文"
     },
     {
@@ -133,6 +133,13 @@
       "source": "掘金·技术热文"
     },
     {
+      "title": "这 10 个新出炉的 GitHub 开源项目，一个比一个有意思。。。",
+      "summary": "01 4 个 Skydive 的开源平替 前两天我写 Skydive 的时候，就说过这么一句话。 看到这个东西，想都不用想，24 小时之内，GitHub 上肯定有人搞个开源版出来。 结果今天看了一下",
+      "url": "https://juejin.cn/post/7724151885204733967",
+      "ts": 1798440750,
+      "source": "掘金·技术热文"
+    },
+    {
       "title": "栗子前端技术周刊第 160 期 - Rstest 1.0、Rollup 5.0、webpack 5.114...",
       "summary": "🌰栗子前端技术周刊第 160 期 (2026.12.21 - 2026.12.26)：浏览前端一周最新消息，学习国内外优秀文章，让我们保持对前端的好奇心。 📢📢📢这是今年最后一期周刊。自明年起，本刊将",
       "url": "https://juejin.cn/post/7723619048781463594",
@@ -140,10 +147,10 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "Redis 8.8 INCREX 实战：我删了固定窗口 Lua，但 Spring Boot 限流远不止 3 行代码",
-      "summary": "维护两年的限流脚本，真正烦人的不是那十几行 Lua，而是 EVALSHA、NOSCRIPT、TTL 兜底和降级。Redis 8.8 的 INCREX 把计数、上下界和过期收进一次原子操作。这篇讲清楚怎",
-      "url": "https://juejin.cn/post/7723180993548533796",
-      "ts": 1798263185,
+      "title": "AI 说“测试通过”，我凭什么信？前端 Harness 的工程实践",
+      "summary": "我们在使用 AI Coding 完成需求开发时，可能会遇到下面这些问题： Agent 改完代码、跑完检查，说可以验收了，但打开页面一看，页面空白还报错。 类似的坑不止一个：验证跑了但跑的是旧代码...",
+      "url": "https://juejin.cn/post/7724144925864247350",
+      "ts": 1798439156,
       "source": "掘金·技术热文"
     },
     {
@@ -154,64 +161,57 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "Claude 号被封了，我用 agy 手搓了个开源平替 3D Builds（还接上了 Codex）",
-      "summary": "Claude 封号后用 agy 零依赖开源了一套 3D Builds 平替：单文件网页模拟 CoreXY 打印与装配，并接入本机 agy/codex 只读对话生成水密 STL。",
-      "url": "https://juejin.cn/post/7723178707301761075",
-      "ts": 1798261697,
-      "source": "掘金·技术热文"
-    },
-    {
-      "title": "韩国散户借钱扑向机器人股",
-      "summary": "热度 5590710",
-      "url": "https://www.toutiao.com/trending/7724531005529440794/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724531005529440794%22%2C%22hot_board_impr_id%22%3A%2220261229125850AF549EA4BBD9F622BA33%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9F%A9%E5%9B%BD%E6%95%A3%E6%88%B7%E5%80%9F%E9%92%B1%E6%89%91%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%82%A1%22%7D&rank=&style_id=40132&topic_id=7724531005529440794",
-      "ts": 1798520331,
+      "title": "华为今年销售收入预计超1万亿",
+      "summary": "热度 17119549",
+      "url": "https://www.toutiao.com/trending/7724914848399625771/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724914848399625771%22%2C%22hot_board_impr_id%22%3A%22202612301138131615FCE5B67089AA88D6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E4%B8%BA%E4%BB%8A%E5%B9%B4%E9%94%80%E5%94%AE%E6%94%B6%E5%85%A5%E9%A2%84%E8%AE%A1%E8%B6%851%E4%B8%87%E4%BA%BF%22%7D&rank=&style_id=40132&topic_id=7724914848399625771",
+      "ts": 1798601894,
       "source": "今日热榜"
     },
     {
-      "title": "机器学习三要素",
-      "summary": "模型、策略和数据；深度学习用多层神经网络自动提取特征。",
+      "title": "二进制",
+      "summary": "只用 0 和 1 表示所有数据，是计算机的底层语言。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "梯度下降",
-      "summary": "沿损失函数负梯度方向迭代更新参数，是神经网络训练的核心方法。",
+      "title": "操作系统",
+      "summary": "管理硬件和软件资源的系统，如 Windows、macOS、Linux。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "过拟合与正则化",
-      "summary": "模型死记硬背训练集，用正则化、Dropout、早停和更多数据抑制。",
+      "title": "进程",
+      "summary": "运行中的程序实例，是系统分配资源的基本单位。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "卷积与池化",
-      "summary": "卷积提取局部特征、参数共享；池化降维并保持平移不变性。",
+      "title": "线程",
+      "summary": "进程内的执行单元，一个进程可有多个线程并行工作。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "CPU",
-      "summary": "中央处理器，计算机的「大脑」，负责执行指令和运算。",
+      "title": "文件系统",
+      "summary": "管理文件如何存储、命名、组织的系统，如 NTFS、ext4。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "内存 RAM",
-      "summary": "临时存储正在运行的数据，断电即清空，速度快。",
+      "title": "HTTP",
+      "summary": "网页传输协议，浏览器与服务器通信的基础。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
     },
     {
-      "title": "硬盘",
-      "summary": "长期存储数据的设备，断电不丢失，速度比内存慢。",
+      "title": "HTTPS",
+      "summary": "加密版的 HTTP，数据传输更安全，网站标配。",
       "url": "",
       "source": "计算机基础",
       "ts": 0
