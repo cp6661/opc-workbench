@@ -1,6 +1,6 @@
 {
-  "updateTime": "2027-01-02 11:36:38",
-  "updateTs": 1798860998,
+  "updateTime": "2027-01-02 11:42:21",
+  "updateTs": 1798861341,
   "date": "2027-01-02",
   "total": 30,
   "ai_news": [
@@ -148,16 +148,9 @@
     },
     {
       "title": "特斯拉发布第三代人形机器人演示视频",
-      "summary": "热度 1988814",
-      "url": "https://www.toutiao.com/trending/7726024304228319753/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227726024304228319753%22%2C%22hot_board_impr_id%22%3A%222027010211363833BE7231785FEE848157%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%96%AF%E6%8B%89%E5%8F%91%E5%B8%83%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91%22%7D&rank=&style_id=40132&topic_id=7726024304228319753",
-      "ts": 1798860998,
-      "source": "今日热榜"
-    },
-    {
-      "title": "华为上汽合作调整 尚界主导权归上汽",
-      "summary": "热度 542015",
-      "url": "https://www.toutiao.com/trending/7725832581963399706/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725832581963399706%22%2C%22hot_board_impr_id%22%3A%222027010211363833BE7231785FEE848157%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E4%B8%BA%E4%B8%8A%E6%B1%BD%E5%90%88%E4%BD%9C%E8%B0%83%E6%95%B4+%E5%B0%9A%E7%95%8C%E4%B8%BB%E5%AF%BC%E6%9D%83%E5%BD%92%E4%B8%8A%E6%B1%BD%22%7D&rank=&style_id=40132&topic_id=7725832581963399706",
-      "ts": 1798860998,
+      "summary": "热度 337170",
+      "url": "https://www.toutiao.com/trending/7726024304228319753/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227726024304228319753%22%2C%22hot_board_impr_id%22%3A%2220270102114220719063C2F6703F943596%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%96%AF%E6%8B%89%E5%8F%91%E5%B8%83%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91%22%7D&rank=&style_id=40132&topic_id=7726024304228319753",
+      "ts": 1798861341,
       "source": "今日热榜"
     },
     {
@@ -165,6 +158,13 @@
       "summary": "“好想有个女朋友啊。在冬日的傍晚，一起并肩散步在夕阳下，我偶尔看看地，偶尔看看天，偶尔看看她。浅浅的余晖挂在她通红的脸颊。她双手放在嘴边呼气，然后捧在我脸上，她笑眯眯地看着我，我笑呵呵地看着她……”",
       "url": "https://juejin.cn/post/7724985518815625251",
       "ts": 1798675210,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "受够了给 React 的设计哲学擦屁股？是时候试试 Svelte 5 了",
+      "summary": "受够了 React 的 useEffect 屎山和满屏 Hooks？Svelte 5 用极简直观的编译时响应式彻底告别心智负担，独立项目和小团队强烈推荐！",
+      "url": "https://juejin.cn/post/7724707568652271626",
+      "ts": 1798604565,
       "source": "掘金·技术热文"
     },
     {
